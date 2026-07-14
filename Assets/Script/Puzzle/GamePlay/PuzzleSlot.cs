@@ -1,12 +1,12 @@
-using System.Collections;
+ï»¿using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using DG.Tweening;
 
 /// <summary>
-/// ¹®Àå ÆÛÁñÀÇ ºóÄ­(½½·Ô)À» °ü¸®ÇÏ´Â Å¬·¡½ºÀÔ´Ï´Ù.
-/// Ä«µå¸¦ µå·Ó ¹Ş¾Æ Á¤´ä ¿©ºÎ¸¦ ÆÇ´ÜÇÏ°í ÇÇµå¹éÀ» Á¦°øÇÕ´Ï´Ù.
+/// ë¬¸ì¥ í¼ì¦ì˜ ë¹ˆì¹¸(ìŠ¬ë¡¯)ì„ ê´€ë¦¬í•˜ëŠ” í´ë˜ìŠ¤ì…ë‹ˆë‹¤.
+/// ì¹´ë“œë¥¼ ë“œë¡­ ë°›ì•„ ì •ë‹µ ì—¬ë¶€ë¥¼ íŒë‹¨í•˜ê³  í”¼ë“œë°±ì„ ì œê³µí•©ë‹ˆë‹¤.
 /// </summary>
 public class PuzzleSlot : MonoBehaviour, IDropHandler, IPointerEnterHandler, IPointerExitHandler
 {
@@ -16,13 +16,13 @@ public class PuzzleSlot : MonoBehaviour, IDropHandler, IPointerEnterHandler, IPo
 
     [HideInInspector]
     /// <summary>
-    /// ÀÌ ½½·Ô¿¡ µé¾î°¡¾ß ÇÒ Á¤´ä ÅØ½ºÆ®ÀÔ´Ï´Ù.
+    /// ì´ ìŠ¬ë¡¯ì— ë“¤ì–´ê°€ì•¼ í•  ì •ë‹µ í…ìŠ¤íŠ¸ì…ë‹ˆë‹¤.
     /// </summary>
     public string correctParticle;
 
     [HideInInspector]
     /// <summary>
-    /// ÆÛÁñ ¸Å´ÏÀú¿¡ ´ëÇÑ ÂüÁ¶ÀÔ´Ï´Ù.
+    /// í¼ì¦ ë§¤ë‹ˆì €ì— ëŒ€í•œ ì°¸ì¡°ì…ë‹ˆë‹¤.
     /// </summary>
     public PuzzleManager puzzleManager;
 
@@ -31,7 +31,7 @@ public class PuzzleSlot : MonoBehaviour, IDropHandler, IPointerEnterHandler, IPo
     // =================================================================================
 
     /// <summary>
-    /// ÀÌ ½½·ÔÀÌ ÀÌ¹Ì ÇØ°áµÇ¾ú´ÂÁö ¿©ºÎÀÔ´Ï´Ù.
+    /// ì´ ìŠ¬ë¡¯ì´ ì´ë¯¸ í•´ê²°ë˜ì—ˆëŠ”ì§€ ì—¬ë¶€ì…ë‹ˆë‹¤.
     /// </summary>
     private bool isSolved = false;
 
@@ -40,12 +40,12 @@ public class PuzzleSlot : MonoBehaviour, IDropHandler, IPointerEnterHandler, IPo
     // =================================================================================
 
     /// <summary>
-    /// ÃÊ±âÈ­¸¦ ¼öÇàÇÕ´Ï´Ù.
+    /// ì´ˆê¸°í™”ë¥¼ ìˆ˜í–‰í•©ë‹ˆë‹¤.
     /// </summary>
     void Start() { }
 
     /// <summary>
-    /// ¸Å ÇÁ·¹ÀÓ È£ÃâµË´Ï´Ù.
+    /// ë§¤ í”„ë ˆì„ í˜¸ì¶œë©ë‹ˆë‹¤.
     /// </summary>
     void Update() { }
 
@@ -54,35 +54,35 @@ public class PuzzleSlot : MonoBehaviour, IDropHandler, IPointerEnterHandler, IPo
     // =================================================================================
 
     /// <summary>
-    /// ¸¶¿ì½º°¡ ½½·Ô À§·Î ¿Ã¶ó¿ÔÀ» ¶§ È£ÃâµË´Ï´Ù. °­Á¶ È¿°ú¸¦ Àç»ıÇÕ´Ï´Ù.
+    /// ë§ˆìš°ìŠ¤ê°€ ìŠ¬ë¡¯ ìœ„ë¡œ ì˜¬ë¼ì™”ì„ ë•Œ í˜¸ì¶œë©ë‹ˆë‹¤. ê°•ì¡° íš¨ê³¼ë¥¼ ì¬ìƒí•©ë‹ˆë‹¤.
     /// </summary>
     public void OnPointerEnter(PointerEventData eventData)
     {
         if (isSolved) return;
 
-        Debug.Log("PuzzleSlot: ¸¶¿ì½º ÁøÀÔ");
+        Debug.Log("PuzzleSlot: ë§ˆìš°ìŠ¤ ì§„ì…");
 
-        // AnimationConfig¸¦ »ç¿ëÇÑ °­Á¶(È®´ë ¹× Èçµé¸²) È¿°ú
+        // AnimationConfigë¥¼ ì‚¬ìš©í•œ ê°•ì¡°(í™•ëŒ€ ë° í”ë“¤ë¦¼) íš¨ê³¼
         transform.DOScale(Vector3.one * AnimationConfig.SlotHoverScale, AnimationConfig.SlotHoverDuration);
         transform.DOShakeRotation(AnimationConfig.SlotShakeDuration, new Vector3(0, 0, 10), (int)AnimationConfig.SlotShakeStrength, 20, true);
     }
 
     /// <summary>
-    /// ¸¶¿ì½º°¡ ½½·Ô¿¡¼­ ¹ş¾î³µÀ» ¶§ È£ÃâµË´Ï´Ù. ¿ø·¡ »óÅÂ·Î º¹±ÍÇÕ´Ï´Ù.
+    /// ë§ˆìš°ìŠ¤ê°€ ìŠ¬ë¡¯ì—ì„œ ë²—ì–´ë‚¬ì„ ë•Œ í˜¸ì¶œë©ë‹ˆë‹¤. ì›ë˜ ìƒíƒœë¡œ ë³µê·€í•©ë‹ˆë‹¤.
     /// </summary>
     public void OnPointerExit(PointerEventData eventData)
     {
         if (isSolved) return;
 
-        Debug.Log("PuzzleSlot: ¸¶¿ì½º ÀÌÅ»");
+        Debug.Log("PuzzleSlot: ë§ˆìš°ìŠ¤ ì´íƒˆ");
 
-        // ¿ø·¡ Å©±â¿Í È¸ÀüÀ¸·Î º¹±¸
+        // ì›ë˜ í¬ê¸°ì™€ íšŒì „ìœ¼ë¡œ ë³µêµ¬
         transform.DOScale(Vector3.one, AnimationConfig.SlotHoverDuration);
         transform.DORotate(Vector3.zero, AnimationConfig.SlotHoverDuration);
     }
 
     /// <summary>
-    /// Ä«µå°¡ ½½·Ô¿¡ µå·ÓµÇ¾úÀ» ¶§ È£ÃâµË´Ï´Ù. Á¤´äÀ» °Ë»çÇÕ´Ï´Ù.
+    /// ì¹´ë“œê°€ ìŠ¬ë¡¯ì— ë“œë¡­ë˜ì—ˆì„ ë•Œ í˜¸ì¶œë©ë‹ˆë‹¤. ì •ë‹µì„ ê²€ì‚¬í•©ë‹ˆë‹¤.
     /// </summary>
     public void OnDrop(PointerEventData eventData)
     {
@@ -91,34 +91,34 @@ public class PuzzleSlot : MonoBehaviour, IDropHandler, IPointerEnterHandler, IPo
         Card card = eventData.pointerDrag.GetComponent<Card>();
         if (card != null)
         {
-            Debug.Log($"µå·ÓµÈ Ä«µå: {card.particleType} | Á¤´ä: {correctParticle}");
+            Debug.Log($"ë“œë¡­ëœ ì¹´ë“œ: {card.particleType} | ì •ë‹µ: {correctParticle}");
 
             if (card.particleType == correctParticle)
             {
-                // --- Á¤´ä Ã³¸® ---
-                Debug.Log("Á¤´äÀÔ´Ï´Ù!");
+                // --- ì •ë‹µ ì²˜ë¦¬ ---
+                Debug.Log("ì •ë‹µì…ë‹ˆë‹¤!");
                 isSolved = true;
 
-                // Ä«µå¸¦ ½½·Ô¿¡ °íÁ¤
+                // ì¹´ë“œë¥¼ ìŠ¬ë¡¯ì— ê³ ì •
                 card.SnapToSlot(transform);
 
-                // ¸Å´ÏÀú¿¡°Ô ÇØ°á ¾Ë¸²
+                // ë§¤ë‹ˆì €ì—ê²Œ í•´ê²° ì•Œë¦¼
                 if (puzzleManager != null)
                 {
                     puzzleManager.NotifySlotSolved(this);
                 }
 
-                // ¾Ö´Ï¸ŞÀÌ¼Ç ÃÊ±âÈ­
+                // ì• ë‹ˆë©”ì´ì…˜ ì´ˆê¸°í™”
                 transform.DOKill();
                 transform.localScale = Vector3.one;
                 transform.localRotation = Quaternion.identity;
             }
             else
             {
-                // --- ¿À´ä Ã³¸® ---
-                Debug.Log("Æ²·È½À´Ï´Ù!");
+                // --- ì˜¤ë‹µ ì²˜ë¦¬ ---
+                Debug.Log("í‹€ë ¸ìŠµë‹ˆë‹¤!");
 
-                // ¸Å´ÏÀú¿¡°Ô ½ÇÆĞ ¾Ë¸² (µ¥¹ÌÁö Ã³¸® µî)
+                // ë§¤ë‹ˆì €ì—ê²Œ ì‹¤íŒ¨ ì•Œë¦¼ (ë°ë¯¸ì§€ ì²˜ë¦¬ ë“±)
                 if (puzzleManager != null)
                 {
                     puzzleManager.NotifySlotFailed(this);
@@ -131,11 +131,11 @@ public class PuzzleSlot : MonoBehaviour, IDropHandler, IPointerEnterHandler, IPo
     // Private Methods
     // =================================================================================
 
-    // (ÇöÀç »ç¿ëµÇ´Â Private ¸Ş¼­µå ¾øÀ½)
+    // (í˜„ì¬ ì‚¬ìš©ë˜ëŠ” Private ë©”ì„œë“œ ì—†ìŒ)
 
     // =================================================================================
     // Coroutines
     // =================================================================================
 
-    // (ÇöÀç »ç¿ëµÇ´Â Coroutine ¾øÀ½)
+    // (í˜„ì¬ ì‚¬ìš©ë˜ëŠ” Coroutine ì—†ìŒ)
 }

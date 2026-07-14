@@ -1,9 +1,9 @@
-using UnityEngine;
+ï»¿using UnityEngine;
 using TMPro;
 using System.Xml;
 
 /// <summary>
-/// ¹®ÀåÀÇ ÅØ½ºÆ® ºÎºĞ(ÇÑÀÚ, ÈÄ¸®°¡³ª, ÇØ¼®)À» UI¿¡ Ç¥½ÃÇÏ´Â Å¬·¡½ºÀÔ´Ï´Ù.
+/// ë¬¸ì¥ì˜ í…ìŠ¤íŠ¸ ë¶€ë¶„(í•œì, í›„ë¦¬ê°€ë‚˜, í•´ì„)ì„ UIì— í‘œì‹œí•˜ëŠ” í´ë˜ìŠ¤ì…ë‹ˆë‹¤.
 /// </summary>
 public class TextChunk : MonoBehaviour
 {
@@ -11,43 +11,43 @@ public class TextChunk : MonoBehaviour
     // Public Member Variables
     // =================================================================================
 
-    [Tooltip("¸ŞÀÎ ÅØ½ºÆ® (ÇÑÀÚ µî)")]
+    [Tooltip("ë©”ì¸ í…ìŠ¤íŠ¸ (í•œì ë“±)")]
     public TextMeshProUGUI mainText;
 
-    [Tooltip("ÈÄ¸®°¡³ª ÅØ½ºÆ® (mainText À§¿¡ À§Ä¡)")]
+    [Tooltip("í›„ë¦¬ê°€ë‚˜ í…ìŠ¤íŠ¸ (mainText ìœ„ì— ìœ„ì¹˜)")]
     public TextMeshProUGUI furiganaText;
 
-    [Tooltip("ÇÑ±¹¾î ÇØ¼® ÅØ½ºÆ® (mainText ¾Æ·¡¿¡ À§Ä¡)")]
+    [Tooltip("í•œêµ­ì–´ í•´ì„ í…ìŠ¤íŠ¸ (mainText ì•„ë˜ì— ìœ„ì¹˜)")]
     public TextMeshProUGUI translationText;
 
     // =================================================================================
     // Private Member Variables
     // =================================================================================
 
-    // (¾øÀ½)
+    // (ì—†ìŒ)
 
     // =================================================================================
     // Unity Event Functions
     // =================================================================================
 
-    // (¾øÀ½)
+    // (ì—†ìŒ)
 
     // =================================================================================
     // Public Methods
     // =================================================================================
 
     /// <summary>
-    /// ÅØ½ºÆ® µ¥ÀÌÅÍ¸¦ ¹Ş¾Æ UI ÄÄÆ÷³ÍÆ®¿¡ ¼³Á¤ÇÕ´Ï´Ù.
+    /// í…ìŠ¤íŠ¸ ë°ì´í„°ë¥¼ ë°›ì•„ UI ì»´í¬ë„ŒíŠ¸ì— ì„¤ì •í•©ë‹ˆë‹¤.
     /// </summary>
-    /// <param name="main">Ç¥½ÃÇÒ ¸ŞÀÎ ÅØ½ºÆ®</param>
-    /// <param name="furigana">ÈÄ¸®°¡³ª (¾øÀ¸¸é ºó ¹®ÀÚ¿­)</param>
-    /// <param name="translation">ÇØ¼® (¾øÀ¸¸é ºó ¹®ÀÚ¿­)</param>
+    /// <param name="main">í‘œì‹œí•  ë©”ì¸ í…ìŠ¤íŠ¸</param>
+    /// <param name="furigana">í›„ë¦¬ê°€ë‚˜ (ì—†ìœ¼ë©´ ë¹ˆ ë¬¸ìì—´)</param>
+    /// <param name="translation">í•´ì„ (ì—†ìœ¼ë©´ ë¹ˆ ë¬¸ìì—´)</param>
     public void SetData(string main, string furigana, string translation)
     {
         if (mainText != null)
         {
             mainText.text = main;
-            // ³»¿ë¿¡ ¸ÂÃç Å©±â Á¶Àı
+            // ë‚´ìš©ì— ë§ì¶° í¬ê¸° ì¡°ì ˆ
             mainText.rectTransform.sizeDelta = new Vector2(mainText.preferredWidth, mainText.preferredHeight);
         }
 
@@ -68,11 +68,11 @@ public class TextChunk : MonoBehaviour
     // Private Methods
     // =================================================================================
 
-    // (¾øÀ½)
+    // (ì—†ìŒ)
 
     // =================================================================================
     // Coroutines
     // =================================================================================
 
-    // (¾øÀ½)
+    // (ì—†ìŒ)
 }

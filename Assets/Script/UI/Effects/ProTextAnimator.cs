@@ -1,17 +1,17 @@
-/// <summary>
-/// TextMeshPro¸¦ À§ÇÑ °í±Ş ÅØ½ºÆ® ¾Ö´Ï¸ŞÀÌÅÍ ½ºÅ©¸³Æ®ÀÔ´Ï´Ù.
-/// 'µğÁöÅĞ Å¸ÀÌÆ÷±×·¡ÇÇ ¿¬ÃâÀÇ ±â¼ú' ¿øÄ¢¿¡ ±â¹İÇÏ¿© È®ÀåµÇ¾ú½À´Ï´Ù.
+ï»¿/// <summary>
+/// TextMeshProë¥¼ ìœ„í•œ ê³ ê¸‰ í…ìŠ¤íŠ¸ ì• ë‹ˆë©”ì´í„° ìŠ¤í¬ë¦½íŠ¸ì…ë‹ˆë‹¤.
+/// 'ë””ì§€í„¸ íƒ€ì´í¬ê·¸ë˜í”¼ ì—°ì¶œì˜ ê¸°ìˆ ' ì›ì¹™ì— ê¸°ë°˜í•˜ì—¬ í™•ì¥ë˜ì—ˆìŠµë‹ˆë‹¤.
 ///
-/// ÁÖ¿ä ±â´É:
-/// - ÅÂ±× ±â¹İ(<wave>)ÀÇ ºÎºĞÀû ¾Ö´Ï¸ŞÀÌ¼Ç Àû¿ë
-/// - ´Ù¾çÇÑ ¹İº¹ ¹× µîÀå ¾Ö´Ï¸ŞÀÌ¼Ç È¿°ú
-/// - °¨¼ºÀû Ç¥ÇöÀ» À§ÇÑ ÀÌÂ¡(Easing) ÇÔ¼ö ½Ã½ºÅÛ
-/// - µğÁî´Ï ¾Ö´Ï¸ŞÀÌ¼Ç ¿øÄ¢ Àû¿ë (¾ØÆ¼½ÃÆäÀÌ¼Ç µî)
-/// - ¸¶¿ì½º È£¹ö¿¡ ¹İÀÀÇÏ´Â ÀÎÅÍ·¢Æ¼ºê È¿°ú
-/// - ¾Ö´Ï¸ŞÀÌ¼Ç ½ÃÀÛ/Á¾·á ½ÃÁ¡ÀÇ ÀÌº¥Æ® Äİ¹é
-/// - UI / ¿ùµå ½ºÆäÀÌ½º È¯°æ¿¡ µû¸¥ ¾Ö´Ï¸ŞÀÌ¼Ç °­µµ ÀÚµ¿ º¸Á¤
+/// ì£¼ìš” ê¸°ëŠ¥:
+/// - íƒœê·¸ ê¸°ë°˜(<wave>)ì˜ ë¶€ë¶„ì  ì• ë‹ˆë©”ì´ì…˜ ì ìš©
+/// - ë‹¤ì–‘í•œ ë°˜ë³µ ë° ë“±ì¥ ì• ë‹ˆë©”ì´ì…˜ íš¨ê³¼
+/// - ê°ì„±ì  í‘œí˜„ì„ ìœ„í•œ ì´ì§•(Easing) í•¨ìˆ˜ ì‹œìŠ¤í…œ
+/// - ë””ì¦ˆë‹ˆ ì• ë‹ˆë©”ì´ì…˜ ì›ì¹™ ì ìš© (ì•¤í‹°ì‹œí˜ì´ì…˜ ë“±)
+/// - ë§ˆìš°ìŠ¤ í˜¸ë²„ì— ë°˜ì‘í•˜ëŠ” ì¸í„°ë™í‹°ë¸Œ íš¨ê³¼
+/// - ì• ë‹ˆë©”ì´ì…˜ ì‹œì‘/ì¢…ë£Œ ì‹œì ì˜ ì´ë²¤íŠ¸ ì½œë°±
+/// - UI / ì›”ë“œ ìŠ¤í˜ì´ìŠ¤ í™˜ê²½ì— ë”°ë¥¸ ì• ë‹ˆë©”ì´ì…˜ ê°•ë„ ìë™ ë³´ì •
 ///
-/// Made by Gemini (±â´É È®Àå ¹× Àç±¸¼º ¹öÀü)
+/// Made by Gemini (ê¸°ëŠ¥ í™•ì¥ ë° ì¬êµ¬ì„± ë²„ì „)
 /// </summary>
 using UnityEngine;
 using UnityEngine.Events;
@@ -29,7 +29,7 @@ using UnityEditor;
 #endif
 
 /// <summary>
-/// TextMeshPro ÄÄÆ÷³ÍÆ®°¡ ÇÊ¿äÇÏ¸ç, ¸¶¿ì½º È£¹ö ÀÌº¥Æ®¸¦ °¨ÁöÇÏ±â À§ÇÑ ÀÎÅÍÆäÀÌ½º¸¦ ±¸ÇöÇÕ´Ï´Ù.
+/// TextMeshPro ì»´í¬ë„ŒíŠ¸ê°€ í•„ìš”í•˜ë©°, ë§ˆìš°ìŠ¤ í˜¸ë²„ ì´ë²¤íŠ¸ë¥¼ ê°ì§€í•˜ê¸° ìœ„í•œ ì¸í„°í˜ì´ìŠ¤ë¥¼ êµ¬í˜„í•©ë‹ˆë‹¤.
 /// </summary>
 [RequireComponent(typeof(TMP_Text))]
 public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExitHandler, IPointerMoveHandler
@@ -39,21 +39,21 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
     // =================================================================================
 
     /// <summary>
-    /// Àû¿ëÇÒ ¼ö ÀÖ´Â ¾Ö´Ï¸ŞÀÌ¼ÇÀÇ Á¾·ù¸¦ Á¤ÀÇÇÕ´Ï´Ù.
+    /// ì ìš©í•  ìˆ˜ ìˆëŠ” ì• ë‹ˆë©”ì´ì…˜ì˜ ì¢…ë¥˜ë¥¼ ì •ì˜í•©ë‹ˆë‹¤.
     /// </summary>
     public enum AnimationType
     {
         None,
-        // --- ¹İº¹ ¾Ö´Ï¸ŞÀÌ¼Ç ---
+        // --- ë°˜ë³µ ì• ë‹ˆë©”ì´ì…˜ ---
         Wave, Jitter, Pulse, Rainbow, Bounce, Wobble, Glitch, GradientSweep, Skew,
-        // --- 1È¸¼º µîÀå ¾Ö´Ï¸ŞÀÌ¼Ç ---
+        // --- 1íšŒì„± ë“±ì¥ ì• ë‹ˆë©”ì´ì…˜ ---
         FadeIn, SlideIn, SpinIn,
-        // --- Æ¯¼ö È¿°ú ---
+        // --- íŠ¹ìˆ˜ íš¨ê³¼ ---
         Typing
     }
 
     /// <summary>
-    /// ´Ù¾çÇÑ ÀÌÂ¡(Easing) ÇÔ¼öÀÇ Á¾·ù¸¦ Á¤ÀÇÇÕ´Ï´Ù. ¾Ö´Ï¸ŞÀÌ¼ÇÀÇ ¼Óµµ °î¼±À» °áÁ¤ÇÕ´Ï´Ù.
+    /// ë‹¤ì–‘í•œ ì´ì§•(Easing) í•¨ìˆ˜ì˜ ì¢…ë¥˜ë¥¼ ì •ì˜í•©ë‹ˆë‹¤. ì• ë‹ˆë©”ì´ì…˜ì˜ ì†ë„ ê³¡ì„ ì„ ê²°ì •í•©ë‹ˆë‹¤.
     /// </summary>
     public enum Ease
     {
@@ -65,25 +65,25 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
         EaseInQuint, EaseOutQuint, EaseInOutQuint,
         EaseInExpo, EaseOutExpo, EaseInOutExpo,
         EaseInCirc, EaseOutCirc, EaseInOutCirc,
-        EaseInBack, EaseOutBack, EaseInOutBack, // ¾ØÆ¼½ÃÆäÀÌ¼Ç(Anticipation) È¿°ú¿¡ À¯¿ë
+        EaseInBack, EaseOutBack, EaseInOutBack, // ì•¤í‹°ì‹œí˜ì´ì…˜(Anticipation) íš¨ê³¼ì— ìœ ìš©
         EaseInElastic, EaseOutElastic, EaseInOutElastic,
         EaseInBounce, EaseOutBounce, EaseInOutBounce
     }
 
     /// <summary>
-    /// ½½¶óÀÌµåÀÎ(SlideIn) ¾Ö´Ï¸ŞÀÌ¼ÇÀÇ ¹æÇâÀ» Á¤ÀÇÇÕ´Ï´Ù.
+    /// ìŠ¬ë¼ì´ë“œì¸(SlideIn) ì• ë‹ˆë©”ì´ì…˜ì˜ ë°©í–¥ì„ ì •ì˜í•©ë‹ˆë‹¤.
     /// </summary>
     public enum SlideDirection { FromBottom, FromTop, FromLeft, FromRight }
 
 
     /// <summary>
-    /// ¾Ö´Ï¸ŞÀÌ¼ÇÀÌ Àû¿ëµÉ ÅØ½ºÆ® ±¸°£ÀÇ Á¤º¸¸¦ ÀúÀåÇÕ´Ï´Ù. (ÅÂ±× ÆÄ½Ì °á°ú)
+    /// ì• ë‹ˆë©”ì´ì…˜ì´ ì ìš©ë  í…ìŠ¤íŠ¸ êµ¬ê°„ì˜ ì •ë³´ë¥¼ ì €ì¥í•©ë‹ˆë‹¤. (íƒœê·¸ íŒŒì‹± ê²°ê³¼)
     /// </summary>
     private struct AnimationSegment
     {
-        public AnimationType Type; // Àû¿ëÇÒ ¾Ö´Ï¸ŞÀÌ¼Ç Å¸ÀÔ
-        public int StartIndex;     // ½ÃÀÛ ±ÛÀÚ ÀÎµ¦½º
-        public int EndIndex;       // ³¡ ±ÛÀÚ ÀÎµ¦½º (ÀÌ ÀÎµ¦½º Á÷Àü±îÁö Àû¿ëµÊ)
+        public AnimationType Type; // ì ìš©í•  ì• ë‹ˆë©”ì´ì…˜ íƒ€ì…
+        public int StartIndex;     // ì‹œì‘ ê¸€ì ì¸ë±ìŠ¤
+        public int EndIndex;       // ë ê¸€ì ì¸ë±ìŠ¤ (ì´ ì¸ë±ìŠ¤ ì§ì „ê¹Œì§€ ì ìš©ë¨)
     }
 
     #endregion
@@ -92,95 +92,95 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
     #region Public Member Variables (Inspector)
     // =================================================================================
 
-    [Header("±âº» ¾Ö´Ï¸ŞÀÌ¼Ç ¼³Á¤")]
-    [Tooltip("ÅÂ±×°¡ ¾ø´Â ÅØ½ºÆ®¿¡ ±âº»À¸·Î Àû¿ëµÉ ¾Ö´Ï¸ŞÀÌ¼ÇÀÔ´Ï´Ù.")]
+    [Header("ê¸°ë³¸ ì• ë‹ˆë©”ì´ì…˜ ì„¤ì •")]
+    [Tooltip("íƒœê·¸ê°€ ì—†ëŠ” í…ìŠ¤íŠ¸ì— ê¸°ë³¸ìœ¼ë¡œ ì ìš©ë  ì• ë‹ˆë©”ì´ì…˜ì…ë‹ˆë‹¤.")]
     public AnimationType defaultAnimationType = AnimationType.None;
 
-    [Tooltip("È°¼ºÈ­ ½Ã ÀÚµ¿À¸·Î ¾Ö´Ï¸ŞÀÌ¼ÇÀ» ½ÃÀÛÇÕ´Ï´Ù.")]
+    [Tooltip("í™œì„±í™” ì‹œ ìë™ìœ¼ë¡œ ì• ë‹ˆë©”ì´ì…˜ì„ ì‹œì‘í•©ë‹ˆë‹¤.")]
     public bool playOnAwake = true;
 
     [Header("Event Callbacks")]
-    [Tooltip("¾Ö´Ï¸ŞÀÌ¼Ç ½ÃÄö½º°¡ ½ÃÀÛµÉ ¶§ È£ÃâµË´Ï´Ù.")]
+    [Tooltip("ì• ë‹ˆë©”ì´ì…˜ ì‹œí€€ìŠ¤ê°€ ì‹œì‘ë  ë•Œ í˜¸ì¶œë©ë‹ˆë‹¤.")]
     public UnityEvent OnAnimationStart;
 
-    [Tooltip("¸ğµç 1È¸¼º ¾Ö´Ï¸ŞÀÌ¼Ç(µîÀå, Å¸ÀÌÇÎ)ÀÌ ¿Ï·áµÇ¾úÀ» ¶§ È£ÃâµË´Ï´Ù.")]
+    [Tooltip("ëª¨ë“  1íšŒì„± ì• ë‹ˆë©”ì´ì…˜(ë“±ì¥, íƒ€ì´í•‘)ì´ ì™„ë£Œë˜ì—ˆì„ ë•Œ í˜¸ì¶œë©ë‹ˆë‹¤.")]
     public UnityEvent OnAnimationComplete;
 
     [TextArea(5, 10)]
-    [Tooltip("¿¡µğÅÍ Å×½ºÆ®¿ë: ¿©±â¿¡ ÅÂ±×¸¦ Æ÷ÇÔÇÑ ÅØ½ºÆ®¸¦ ÀÔ·ÂÇÏ°í 'Apply Text' ¹öÆ°À» ´©¸£¼¼¿ä.")]
-    public string taggedTextForEditor = "ÀÌ°÷¿¡ <wave>¿şÀÌºê</wave> È¿°ú¿Í <bounce>¹Ù¿î½º</bounce> È¿°ú¸¦ Å×½ºÆ®ÇÕ´Ï´Ù. <rainbow>¹«Áö°³</rainbow> È¿°úµµ!";
+    [Tooltip("ì—ë””í„° í…ŒìŠ¤íŠ¸ìš©: ì—¬ê¸°ì— íƒœê·¸ë¥¼ í¬í•¨í•œ í…ìŠ¤íŠ¸ë¥¼ ì…ë ¥í•˜ê³  'Apply Text' ë²„íŠ¼ì„ ëˆ„ë¥´ì„¸ìš”.")]
+    public string taggedTextForEditor = "ì´ê³³ì— <wave>ì›¨ì´ë¸Œ</wave> íš¨ê³¼ì™€ <bounce>ë°”ìš´ìŠ¤</bounce> íš¨ê³¼ë¥¼ í…ŒìŠ¤íŠ¸í•©ë‹ˆë‹¤. <rainbow>ë¬´ì§€ê°œ</rainbow> íš¨ê³¼ë„!";
 
-    // --- È¿°úº° »ó¼¼ ¼³Á¤ ---
-    [Header("Wave È¿°ú ¼³Á¤")]
+    // --- íš¨ê³¼ë³„ ìƒì„¸ ì„¤ì • ---
+    [Header("Wave íš¨ê³¼ ì„¤ì •")]
     [Range(0.1f, 10f)] public float waveSpeed = 2f;
     [Range(0.1f, 50f)] public float waveAmplitude = 10f;
     [Range(0.1f, 5f)] public float waveFrequency = 0.5f;
 
-    [Header("Jitter È¿°ú ¼³Á¤")]
+    [Header("Jitter íš¨ê³¼ ì„¤ì •")]
     [Range(0.1f, 50f)] public float jitterIntensity = 5f;
     public bool jitterPerFrame = true;
 
-    [Header("Pulse È¿°ú ¼³Á¤")]
+    [Header("Pulse íš¨ê³¼ ì„¤ì •")]
     [Range(0.1f, 10f)] public float pulseSpeed = 3f;
     [Range(0.1f, 2f)] public float pulseMagnitude = 0.25f;
 
-    [Header("Rainbow È¿°ú ¼³Á¤")]
+    [Header("Rainbow íš¨ê³¼ ì„¤ì •")]
     [Range(0.1f, 10f)] public float rainbowSpeed = 2f;
 
-    [Header("Bounce È¿°ú ¼³Á¤")]
+    [Header("Bounce íš¨ê³¼ ì„¤ì •")]
     [Range(0.1f, 20f)] public float bounceSpeed = 5f;
     [Range(0.1f, 50f)] public float bounceAmplitude = 10f;
 
-    [Header("Wobble È¿°ú ¼³Á¤")]
+    [Header("Wobble íš¨ê³¼ ì„¤ì •")]
     [Range(0.1f, 20f)] public float wobbleSpeed = 5f;
     [Range(0.1f, 45f)] public float wobbleAngle = 15f;
 
-    [Header("Glitch È¿°ú ¼³Á¤")]
+    [Header("Glitch íš¨ê³¼ ì„¤ì •")]
     [Range(1f, 100f)] public float glitchIntensity = 20f;
     [Range(0.01f, 0.5f)] public float glitchFrequency = 0.1f;
 
-    [Header("Gradient Sweep È¿°ú ¼³Á¤")]
+    [Header("Gradient Sweep íš¨ê³¼ ì„¤ì •")]
     public Color gradientColorA = Color.red;
     public Color gradientColorB = Color.blue;
     [Range(0.1f, 10f)] public float gradientSpeed = 1f;
     [Range(0.1f, 5f)] public float gradientWidth = 1f;
 
-    [Header("Skew È¿°ú ¼³Á¤")]
+    [Header("Skew íš¨ê³¼ ì„¤ì •")]
     [Range(0.1f, 20f)] public float skewSpeed = 5f;
     [Range(0.1f, 50f)] public float skewIntensity = 10f;
 
-    [Header("Fade In È¿°ú ¼³Á¤")]
+    [Header("Fade In íš¨ê³¼ ì„¤ì •")]
     public Ease fadeInEase = Ease.EaseOutCubic;
     [Range(0.1f, 5f)] public float fadeInDuration = 1.0f;
     [Range(0.01f, 1f)] public float fadeInDelay = 0.05f;
 
-    [Header("Slide In È¿°ú ¼³Á¤")]
+    [Header("Slide In íš¨ê³¼ ì„¤ì •")]
     public Ease slideInEase = Ease.EaseOutBack;
     public SlideDirection slideInDirection = SlideDirection.FromBottom;
     [Range(1f, 200f)] public float slideInDistance = 50f;
     [Range(0.1f, 5f)] public float slideInDuration = 0.5f;
     [Range(0.01f, 1f)] public float slideInDelay = 0.03f;
-    [Range(0f, 2f)] public float slideInAnticipation = 1.7f; // EaseIn/OutBack¿¡¼­ »ç¿ëµÇ´Â °ª
+    [Range(0f, 2f)] public float slideInAnticipation = 1.7f; // EaseIn/OutBackì—ì„œ ì‚¬ìš©ë˜ëŠ” ê°’
 
-    [Header("Spin In È¿°ú ¼³Á¤")]
+    [Header("Spin In íš¨ê³¼ ì„¤ì •")]
     public Ease spinInEase = Ease.EaseOutCubic;
     [Range(0.1f, 5f)] public float spinInDuration = 0.5f;
     [Range(0.01f, 1f)] public float spinInDelay = 0.05f;
 
-    [Header("Typing È¿°ú ¼³Á¤")]
-    [Tooltip("Default Animation TypeÀÌ TypingÀÏ °æ¿ì¿¡¸¸ ÀÛµ¿ÇÕ´Ï´Ù.")]
+    [Header("Typing íš¨ê³¼ ì„¤ì •")]
+    [Tooltip("Default Animation Typeì´ Typingì¼ ê²½ìš°ì—ë§Œ ì‘ë™í•©ë‹ˆë‹¤.")]
     [Range(1f, 100f)] public float typingSpeed = 20f;
 
     [Header("Hover Interaction")]
-    [Tooltip("¸¶¿ì½º È£¹ö È¿°ú¸¦ È°¼ºÈ­ÇÕ´Ï´Ù.")]
+    [Tooltip("ë§ˆìš°ìŠ¤ í˜¸ë²„ íš¨ê³¼ë¥¼ í™œì„±í™”í•©ë‹ˆë‹¤.")]
     public bool enableHoverEffect = true;
-    [Tooltip("¸¶¿ì½º¸¦ ¿Ã·ÈÀ» ¶§ Àû¿ëÇÒ ¾Ö´Ï¸ŞÀÌ¼Ç Å¸ÀÔÀÔ´Ï´Ù.")]
+    [Tooltip("ë§ˆìš°ìŠ¤ë¥¼ ì˜¬ë ¸ì„ ë•Œ ì ìš©í•  ì• ë‹ˆë©”ì´ì…˜ íƒ€ì…ì…ë‹ˆë‹¤.")]
     public AnimationType hoverAnimationType = AnimationType.Pulse;
-    [Tooltip("È£¹ö È¿°úÀÇ °­µµ/Å©±â ÀÔ´Ï´Ù. (Pulse, Bounce µî¿¡ »ç¿ë)")]
+    [Tooltip("í˜¸ë²„ íš¨ê³¼ì˜ ê°•ë„/í¬ê¸° ì…ë‹ˆë‹¤. (Pulse, Bounce ë“±ì— ì‚¬ìš©)")]
     [Range(0.1f, 3f)] public float hoverMagnitude = 1.2f;
 
     [Header("Scale Correction")]
-    [Tooltip("¿ùµå ½ºÆäÀÌ½º TextMeshProÀÇ ¾Ö´Ï¸ŞÀÌ¼Ç °­µµ¸¦ Á¶ÀıÇÏ±â À§ÇÑ ¹èÀ²ÀÔ´Ï´Ù. UIÀÇ °æ¿ì 1, ¿ùµå ½ºÆäÀÌ½ºÀÇ °æ¿ì 0.01 ~ 0.1 »çÀÌÀÇ ÀÛÀº °ªÀ» ±ÇÀåÇÕ´Ï´Ù.")]
+    [Tooltip("ì›”ë“œ ìŠ¤í˜ì´ìŠ¤ TextMeshProì˜ ì• ë‹ˆë©”ì´ì…˜ ê°•ë„ë¥¼ ì¡°ì ˆí•˜ê¸° ìœ„í•œ ë°°ìœ¨ì…ë‹ˆë‹¤. UIì˜ ê²½ìš° 1, ì›”ë“œ ìŠ¤í˜ì´ìŠ¤ì˜ ê²½ìš° 0.01 ~ 0.1 ì‚¬ì´ì˜ ì‘ì€ ê°’ì„ ê¶Œì¥í•©ë‹ˆë‹¤.")]
     public float worldSpaceScaleFactor = 0.05f;
 
     #endregion
@@ -190,52 +190,52 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
     // =================================================================================
 
     /// <summary>
-    /// ´ë»ó TextMeshPro ÄÄÆ÷³ÍÆ®ÀÔ´Ï´Ù.
+    /// ëŒ€ìƒ TextMeshPro ì»´í¬ë„ŒíŠ¸ì…ë‹ˆë‹¤.
     /// </summary>
     private TMP_Text m_textComponent;
 
     /// <summary>
-    /// ÇöÀç ¾Ö´Ï¸ŞÀÌ¼ÇÀÌ Àç»ı ÁßÀÎÁö ¿©ºÎ¸¦ ³ªÅ¸³À´Ï´Ù.
+    /// í˜„ì¬ ì• ë‹ˆë©”ì´ì…˜ì´ ì¬ìƒ ì¤‘ì¸ì§€ ì—¬ë¶€ë¥¼ ë‚˜íƒ€ëƒ…ë‹ˆë‹¤.
     /// </summary>
     private bool isAnimating = false;
 
     /// <summary>
-    /// ÇöÀç ½ÇÇà ÁßÀÎ ¸ŞÀÎ ¾Ö´Ï¸ŞÀÌ¼Ç ÄÚ·çÆ¾ÀÔ´Ï´Ù.
+    /// í˜„ì¬ ì‹¤í–‰ ì¤‘ì¸ ë©”ì¸ ì• ë‹ˆë©”ì´ì…˜ ì½”ë£¨í‹´ì…ë‹ˆë‹¤.
     /// </summary>
     private Coroutine animationCoroutine;
 
     /// <summary>
-    /// ÅØ½ºÆ®ÀÇ ¿øº» Á¤Á¡(vertex) À§Ä¡ µ¥ÀÌÅÍ¸¦ ÀúÀåÇÕ´Ï´Ù. ¾Ö´Ï¸ŞÀÌ¼Ç °è»êÀÇ ±âÁØÀÌ µË´Ï´Ù.
+    /// í…ìŠ¤íŠ¸ì˜ ì›ë³¸ ì •ì (vertex) ìœ„ì¹˜ ë°ì´í„°ë¥¼ ì €ì¥í•©ë‹ˆë‹¤. ì• ë‹ˆë©”ì´ì…˜ ê³„ì‚°ì˜ ê¸°ì¤€ì´ ë©ë‹ˆë‹¤.
     /// </summary>
     private Vector3[] originalVertices;
 
     /// <summary>
-    /// ÅØ½ºÆ®ÀÇ ¿øº» »ö»ó µ¥ÀÌÅÍ¸¦ ÀúÀåÇÕ´Ï´Ù.
+    /// í…ìŠ¤íŠ¸ì˜ ì›ë³¸ ìƒ‰ìƒ ë°ì´í„°ë¥¼ ì €ì¥í•©ë‹ˆë‹¤.
     /// </summary>
     private Color32[] originalColors;
 
     /// <summary>
-    /// ÆÄ½ÌµÈ ¾Ö´Ï¸ŞÀÌ¼Ç ÅÂ±× Á¤º¸¸¦ ÀúÀåÇÏ´Â ¸®½ºÆ®ÀÔ´Ï´Ù.
+    /// íŒŒì‹±ëœ ì• ë‹ˆë©”ì´ì…˜ íƒœê·¸ ì •ë³´ë¥¼ ì €ì¥í•˜ëŠ” ë¦¬ìŠ¤íŠ¸ì…ë‹ˆë‹¤.
     /// </summary>
     private List<AnimationSegment> animationSegments = new List<AnimationSegment>();
 
     /// <summary>
-    /// 1È¸¼º µîÀå ¾Ö´Ï¸ŞÀÌ¼ÇÀÌ ½ÃÀÛµÈ ½Ã°£ÀÔ´Ï´Ù.
+    /// 1íšŒì„± ë“±ì¥ ì• ë‹ˆë©”ì´ì…˜ì´ ì‹œì‘ëœ ì‹œê°„ì…ë‹ˆë‹¤.
     /// </summary>
     private float animationStartTime;
 
     /// <summary>
-    /// ¸¶¿ì½º Ä¿¼­°¡ ÇöÀç À§¿¡ ÀÖ´Â ±ÛÀÚÀÇ ÀÎµ¦½ºÀÔ´Ï´Ù. (-1ÀÌ¸é È£¹öµÈ ±ÛÀÚ ¾øÀ½)
+    /// ë§ˆìš°ìŠ¤ ì»¤ì„œê°€ í˜„ì¬ ìœ„ì— ìˆëŠ” ê¸€ìì˜ ì¸ë±ìŠ¤ì…ë‹ˆë‹¤. (-1ì´ë©´ í˜¸ë²„ëœ ê¸€ì ì—†ìŒ)
     /// </summary>
     private int hoveredCharIndex = -1;
 
     /// <summary>
-    /// UI ¶Ç´Â ¿ùµå ½ºÆäÀÌ½º È¯°æ¿¡ µû¶ó ½ÇÁ¦ ¾Ö´Ï¸ŞÀÌ¼Ç °­µµ¿¡ Àû¿ëµÉ ¹èÀ²ÀÔ´Ï´Ù.
+    /// UI ë˜ëŠ” ì›”ë“œ ìŠ¤í˜ì´ìŠ¤ í™˜ê²½ì— ë”°ë¼ ì‹¤ì œ ì• ë‹ˆë©”ì´ì…˜ ê°•ë„ì— ì ìš©ë  ë°°ìœ¨ì…ë‹ˆë‹¤.
     /// </summary>
     private float m_effectiveScale = 1.0f;
 
     /// <summary>
-    /// ÅØ½ºÆ®°¡ ¿ÜºÎ¿¡¼­ º¯°æµÇ¾ú´ÂÁö °¨ÁöÇÏ±â À§ÇØ ÀÌÀü ÅØ½ºÆ®¸¦ ÀúÀåÇÕ´Ï´Ù.
+    /// í…ìŠ¤íŠ¸ê°€ ì™¸ë¶€ì—ì„œ ë³€ê²½ë˜ì—ˆëŠ”ì§€ ê°ì§€í•˜ê¸° ìœ„í•´ ì´ì „ í…ìŠ¤íŠ¸ë¥¼ ì €ì¥í•©ë‹ˆë‹¤.
     /// </summary>
     private string m_previousText;
 
@@ -246,46 +246,46 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
     // =================================================================================
 
     /// <summary>
-    /// ÄÄÆ÷³ÍÆ®°¡ Ã³À½ È°¼ºÈ­µÉ ¶§ È£ÃâµË´Ï´Ù. ÄÄÆ÷³ÍÆ® ÃÊ±âÈ­ ¹× È¯°æ °¨Áö¸¦ ¼öÇàÇÕ´Ï´Ù.
+    /// ì»´í¬ë„ŒíŠ¸ê°€ ì²˜ìŒ í™œì„±í™”ë  ë•Œ í˜¸ì¶œë©ë‹ˆë‹¤. ì»´í¬ë„ŒíŠ¸ ì´ˆê¸°í™” ë° í™˜ê²½ ê°ì§€ë¥¼ ìˆ˜í–‰í•©ë‹ˆë‹¤.
     /// </summary>
     private void Awake()
     {
         m_textComponent = GetComponent<TMP_Text>();
 
-        // ÅØ½ºÆ® º¯°æ °¨Áö¸¦ À§ÇØ ÃÊ±â ÅØ½ºÆ®¸¦ ÀúÀåÇÕ´Ï´Ù.
+        // í…ìŠ¤íŠ¸ ë³€ê²½ ê°ì§€ë¥¼ ìœ„í•´ ì´ˆê¸° í…ìŠ¤íŠ¸ë¥¼ ì €ì¥í•©ë‹ˆë‹¤.
         m_previousText = m_textComponent.text;
 
-        // ºÎ¸ğ Áß¿¡ Canvas ÄÄÆ÷³ÍÆ®°¡ ÀÖ´ÂÁö ¿©ºÎ·Î UI/¿ùµå ½ºÆäÀÌ½º È¯°æÀ» °¨ÁöÇÏ°í, ±×¿¡ ¸Â´Â ¹èÀ²(scale)À» ¼³Á¤ÇÕ´Ï´Ù.
+        // ë¶€ëª¨ ì¤‘ì— Canvas ì»´í¬ë„ŒíŠ¸ê°€ ìˆëŠ”ì§€ ì—¬ë¶€ë¡œ UI/ì›”ë“œ ìŠ¤í˜ì´ìŠ¤ í™˜ê²½ì„ ê°ì§€í•˜ê³ , ê·¸ì— ë§ëŠ” ë°°ìœ¨(scale)ì„ ì„¤ì •í•©ë‹ˆë‹¤.
         if (GetComponentInParent<Canvas>() == null)
         {
-            // ºÎ¸ğ¿¡ Canvas°¡ ¾øÀ¸¸é ¿ùµå ½ºÆäÀÌ½º TextMeshPro·Î ÆÇ´ÜÇÕ´Ï´Ù.
+            // ë¶€ëª¨ì— Canvasê°€ ì—†ìœ¼ë©´ ì›”ë“œ ìŠ¤í˜ì´ìŠ¤ TextMeshProë¡œ íŒë‹¨í•©ë‹ˆë‹¤.
             m_effectiveScale = worldSpaceScaleFactor;
         }
         else
         {
-            // ºÎ¸ğ¿¡ Canvas°¡ ÀÖÀ¸¸é UI TextMeshProUGUI·Î ÆÇ´ÜÇÕ´Ï´Ù.
+            // ë¶€ëª¨ì— Canvasê°€ ìˆìœ¼ë©´ UI TextMeshProUGUIë¡œ íŒë‹¨í•©ë‹ˆë‹¤.
             m_effectiveScale = 1.0f;
         }
 
         if (playOnAwake)
         {
-            // ÄÄÆ÷³ÍÆ®¿¡ ÀÌ¹Ì ÀÖ´Â ÅØ½ºÆ®¸¦ ÆÄ½ÌÇÏ¿© ¾Ö´Ï¸ŞÀÌ¼ÇÀ» ½ÃÀÛÇÕ´Ï´Ù.
+            // ì»´í¬ë„ŒíŠ¸ì— ì´ë¯¸ ìˆëŠ” í…ìŠ¤íŠ¸ë¥¼ íŒŒì‹±í•˜ì—¬ ì• ë‹ˆë©”ì´ì…˜ì„ ì‹œì‘í•©ë‹ˆë‹¤.
             SetText(m_textComponent.text);
         }
     }
 
     /// <summary>
-    /// ¸Å ÇÁ·¹ÀÓ¸¶´Ù È£ÃâµË´Ï´Ù. ¾Ö´Ï¸ŞÀÌ¼ÇÀÌ È°¼ºÈ­ »óÅÂÀÏ ¶§ ÅØ½ºÆ® ¸Ş½¬¸¦ ¾÷µ¥ÀÌÆ®ÇÕ´Ï´Ù.
+    /// ë§¤ í”„ë ˆì„ë§ˆë‹¤ í˜¸ì¶œë©ë‹ˆë‹¤. ì• ë‹ˆë©”ì´ì…˜ì´ í™œì„±í™” ìƒíƒœì¼ ë•Œ í…ìŠ¤íŠ¸ ë©”ì‰¬ë¥¼ ì—…ë°ì´íŠ¸í•©ë‹ˆë‹¤.
     /// </summary>
     private void Update()
     {
-        // ÅØ½ºÆ®°¡ ¿ÜºÎ ½ºÅ©¸³Æ®³ª ÀÎ½ºÆåÅÍ¿¡¼­ Á÷Á¢ º¯°æµÇ¾ú´ÂÁö °¨ÁöÇÕ´Ï´Ù.
+        // í…ìŠ¤íŠ¸ê°€ ì™¸ë¶€ ìŠ¤í¬ë¦½íŠ¸ë‚˜ ì¸ìŠ¤í™í„°ì—ì„œ ì§ì ‘ ë³€ê²½ë˜ì—ˆëŠ”ì§€ ê°ì§€í•©ë‹ˆë‹¤.
         if (m_textComponent.text != m_previousText)
         {
-            // ÅØ½ºÆ®°¡ º¯°æµÇ¾úÀ¸¹Ç·Î, ¸ğµç ¾Ö´Ï¸ŞÀÌ¼Ç µ¥ÀÌÅÍ¿Í »óÅÂ¸¦ ÃÊ±âÈ­ÇÏ°í
-            // »õ ÅØ½ºÆ®¸¦ ±âÁØÀ¸·Î ¾Ö´Ï¸ŞÀÌ¼ÇÀ» ´Ù½Ã ½ÃÀÛÇÕ´Ï´Ù.
+            // í…ìŠ¤íŠ¸ê°€ ë³€ê²½ë˜ì—ˆìœ¼ë¯€ë¡œ, ëª¨ë“  ì• ë‹ˆë©”ì´ì…˜ ë°ì´í„°ì™€ ìƒíƒœë¥¼ ì´ˆê¸°í™”í•˜ê³ 
+            // ìƒˆ í…ìŠ¤íŠ¸ë¥¼ ê¸°ì¤€ìœ¼ë¡œ ì• ë‹ˆë©”ì´ì…˜ì„ ë‹¤ì‹œ ì‹œì‘í•©ë‹ˆë‹¤.
             SetText(m_textComponent.text);
-            return; // SetText°¡ ¸ğµç °ÍÀ» Ã³¸®ÇßÀ¸¹Ç·Î ÀÌ¹ø ÇÁ·¹ÀÓÀÇ ³ª¸ÓÁö Update ·ÎÁ÷Àº °Ç³Ê¶İ´Ï´Ù.
+            return; // SetTextê°€ ëª¨ë“  ê²ƒì„ ì²˜ë¦¬í–ˆìœ¼ë¯€ë¡œ ì´ë²ˆ í”„ë ˆì„ì˜ ë‚˜ë¨¸ì§€ Update ë¡œì§ì€ ê±´ë„ˆëœë‹ˆë‹¤.
         }
 
         if (!isAnimating) return;
@@ -295,22 +295,22 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
 
         if (textInfo.characterCount == 0) return;
 
-        // ¿øº» ¸Ş½¬ µ¥ÀÌÅÍ°¡ À¯È¿ÇÑÁö È®ÀÎÇÏ°í, À¯È¿ÇÏÁö ¾ÊÀ¸¸é ´Ù½Ã »ı¼ºÇÕ´Ï´Ù.
+        // ì›ë³¸ ë©”ì‰¬ ë°ì´í„°ê°€ ìœ íš¨í•œì§€ í™•ì¸í•˜ê³ , ìœ íš¨í•˜ì§€ ì•Šìœ¼ë©´ ë‹¤ì‹œ ìƒì„±í•©ë‹ˆë‹¤.
         if (originalVertices == null || originalColors == null || originalVertices.Length != textInfo.meshInfo[0].vertices.Length)
         {
             StartCoroutine(ForceUpdateAndStoreMeshData());
             return;
         }
 
-        // ¸Å ÇÁ·¹ÀÓ ¿øº» µ¥ÀÌÅÍ·ÎºÎÅÍ ¸Ş½¬ Á¤º¸¸¦ º¹»çÇÏ¿© ¾Ö´Ï¸ŞÀÌ¼Ç °è»êÀ» ½ÃÀÛÇÕ´Ï´Ù.
+        // ë§¤ í”„ë ˆì„ ì›ë³¸ ë°ì´í„°ë¡œë¶€í„° ë©”ì‰¬ ì •ë³´ë¥¼ ë³µì‚¬í•˜ì—¬ ì• ë‹ˆë©”ì´ì…˜ ê³„ì‚°ì„ ì‹œì‘í•©ë‹ˆë‹¤.
         var meshInfo = textInfo.meshInfo[0];
-        if (meshInfo.vertices.Length != originalVertices.Length) return; // ÅØ½ºÆ® º¯°æ Áß ¿À·ù ¹æÁö
+        if (meshInfo.vertices.Length != originalVertices.Length) return; // í…ìŠ¤íŠ¸ ë³€ê²½ ì¤‘ ì˜¤ë¥˜ ë°©ì§€
 
         System.Array.Copy(originalVertices, meshInfo.vertices, originalVertices.Length);
         System.Array.Copy(originalColors, meshInfo.colors32, originalColors.Length);
 
-        // 1. ±âº»/ÅÂ±× ¾Ö´Ï¸ŞÀÌ¼ÇÀ» Àû¿ëÇÕ´Ï´Ù.
-        // ÅÂ±×°¡ Àû¿ëµÈ ¼¼±×¸ÕÆ®ºÎÅÍ Ã³¸®
+        // 1. ê¸°ë³¸/íƒœê·¸ ì• ë‹ˆë©”ì´ì…˜ì„ ì ìš©í•©ë‹ˆë‹¤.
+        // íƒœê·¸ê°€ ì ìš©ëœ ì„¸ê·¸ë¨¼íŠ¸ë¶€í„° ì²˜ë¦¬
         foreach (var segment in animationSegments)
         {
             for (int i = segment.StartIndex; i < segment.EndIndex; i++)
@@ -318,7 +318,7 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
                 ApplyAnimationToCharacter(i, segment.Type, textInfo, meshInfo.vertices, meshInfo.colors32, false);
             }
         }
-        // ÅÂ±×°¡ ¾ø´Â ºÎºĞ¿¡ ±âº» ¾Ö´Ï¸ŞÀÌ¼Ç Àû¿ë
+        // íƒœê·¸ê°€ ì—†ëŠ” ë¶€ë¶„ì— ê¸°ë³¸ ì• ë‹ˆë©”ì´ì…˜ ì ìš©
         if (defaultAnimationType != AnimationType.None)
         {
             for (int i = 0; i < textInfo.characterCount; i++)
@@ -330,26 +330,26 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
             }
         }
 
-        // 2. È£¹ö È¿°ú°¡ ÀÖ´Ù¸é ±âÁ¸ ¾Ö´Ï¸ŞÀÌ¼Ç À§¿¡ µ¤¾î¾¹´Ï´Ù.
+        // 2. í˜¸ë²„ íš¨ê³¼ê°€ ìˆë‹¤ë©´ ê¸°ì¡´ ì• ë‹ˆë©”ì´ì…˜ ìœ„ì— ë®ì–´ì”ë‹ˆë‹¤.
         if (enableHoverEffect && hoveredCharIndex != -1)
         {
-            // È£¹öµÈ ±ÛÀÚÀÇ Á¤Á¡ Á¤º¸¸¸ ¿øº»À¸·Î µÇµ¹¸° ÈÄ È¿°ú¸¦ Àû¿ëÇÕ´Ï´Ù.
+            // í˜¸ë²„ëœ ê¸€ìì˜ ì •ì  ì •ë³´ë§Œ ì›ë³¸ìœ¼ë¡œ ë˜ëŒë¦° í›„ íš¨ê³¼ë¥¼ ì ìš©í•©ë‹ˆë‹¤.
             ResetCharacterVertices(hoveredCharIndex, textInfo, meshInfo.vertices);
             ApplyAnimationToCharacter(hoveredCharIndex, hoverAnimationType, textInfo, meshInfo.vertices, meshInfo.colors32, true);
         }
 
 
-        // ¼öÁ¤µÈ ¸Ş½¬ Á¤º¸¸¦ TextMeshPro ÄÄÆ÷³ÍÆ®¿¡ ´Ù½Ã Àû¿ëÇÕ´Ï´Ù.
+        // ìˆ˜ì •ëœ ë©”ì‰¬ ì •ë³´ë¥¼ TextMeshPro ì»´í¬ë„ŒíŠ¸ì— ë‹¤ì‹œ ì ìš©í•©ë‹ˆë‹¤.
         for (int i = 0; i < textInfo.meshInfo.Length; i++)
         {
             var currentMeshInfo = textInfo.meshInfo[i];
-            if (i == 0) // ¸ŞÀÎ ¸Ş½¬(0¹ø)¸¸ ¾÷µ¥ÀÌÆ®ÇÕ´Ï´Ù.
+            if (i == 0) // ë©”ì¸ ë©”ì‰¬(0ë²ˆ)ë§Œ ì—…ë°ì´íŠ¸í•©ë‹ˆë‹¤.
             {
                 currentMeshInfo.mesh.vertices = meshInfo.vertices;
                 currentMeshInfo.mesh.colors32 = meshInfo.colors32;
                 m_textComponent.UpdateGeometry(currentMeshInfo.mesh, i);
             }
-            // »ö»ó µ¥ÀÌÅÍ°¡ º¯°æµÇ¾úÀ¸¹Ç·Î ¾÷µ¥ÀÌÆ® ÇÃ·¡±×¸¦ Àü´ŞÇÕ´Ï´Ù.
+            // ìƒ‰ìƒ ë°ì´í„°ê°€ ë³€ê²½ë˜ì—ˆìœ¼ë¯€ë¡œ ì—…ë°ì´íŠ¸ í”Œë˜ê·¸ë¥¼ ì „ë‹¬í•©ë‹ˆë‹¤.
             if (currentMeshInfo.colors32 != null)
             {
                 m_textComponent.UpdateVertexData(TMP_VertexDataUpdateFlags.Colors32);
@@ -358,35 +358,35 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
     }
 
     /// <summary>
-    /// ¸¶¿ì½º Æ÷ÀÎÅÍ°¡ ÀÌ UI ¿ä¼Ò ¿µ¿ª¿¡ µé¾î¿ÔÀ» ¶§ È£ÃâµË´Ï´Ù. (IPointerEnterHandler ÀÎÅÍÆäÀÌ½º ±¸Çö)
+    /// ë§ˆìš°ìŠ¤ í¬ì¸í„°ê°€ ì´ UI ìš”ì†Œ ì˜ì—­ì— ë“¤ì–´ì™”ì„ ë•Œ í˜¸ì¶œë©ë‹ˆë‹¤. (IPointerEnterHandler ì¸í„°í˜ì´ìŠ¤ êµ¬í˜„)
     /// </summary>
-    /// <param name="eventData">ÀÌº¥Æ® µ¥ÀÌÅÍÀÔ´Ï´Ù.</param>
+    /// <param name="eventData">ì´ë²¤íŠ¸ ë°ì´í„°ì…ë‹ˆë‹¤.</param>
     public void OnPointerEnter(PointerEventData eventData)
     {
-        // ÇöÀç´Â Æ¯º°ÇÑ ·ÎÁ÷ÀÌ ¾øÁö¸¸, ÇâÈÄ È®ÀåÀ» À§ÇØ ÀÎÅÍÆäÀÌ½º¸¦ À¯ÁöÇÕ´Ï´Ù.
+        // í˜„ì¬ëŠ” íŠ¹ë³„í•œ ë¡œì§ì´ ì—†ì§€ë§Œ, í–¥í›„ í™•ì¥ì„ ìœ„í•´ ì¸í„°í˜ì´ìŠ¤ë¥¼ ìœ ì§€í•©ë‹ˆë‹¤.
     }
 
     /// <summary>
-    /// ¸¶¿ì½º Æ÷ÀÎÅÍ°¡ ÀÌ UI ¿ä¼Ò ¿µ¿ª¿¡¼­ ¹ş¾î³µÀ» ¶§ È£ÃâµË´Ï´Ù. (IPointerExitHandler ÀÎÅÍÆäÀÌ½º ±¸Çö)
+    /// ë§ˆìš°ìŠ¤ í¬ì¸í„°ê°€ ì´ UI ìš”ì†Œ ì˜ì—­ì—ì„œ ë²—ì–´ë‚¬ì„ ë•Œ í˜¸ì¶œë©ë‹ˆë‹¤. (IPointerExitHandler ì¸í„°í˜ì´ìŠ¤ êµ¬í˜„)
     /// </summary>
-    /// <param name="eventData">ÀÌº¥Æ® µ¥ÀÌÅÍÀÔ´Ï´Ù.</param>
+    /// <param name="eventData">ì´ë²¤íŠ¸ ë°ì´í„°ì…ë‹ˆë‹¤.</param>
     public void OnPointerExit(PointerEventData eventData)
     {
-        hoveredCharIndex = -1; // ¸¶¿ì½º°¡ ¿µ¿ªÀ» ¹ş¾î³ª¸é È£¹ö ÀÎµ¦½º¸¦ ÃÊ±âÈ­ÇÕ´Ï´Ù.
+        hoveredCharIndex = -1; // ë§ˆìš°ìŠ¤ê°€ ì˜ì—­ì„ ë²—ì–´ë‚˜ë©´ í˜¸ë²„ ì¸ë±ìŠ¤ë¥¼ ì´ˆê¸°í™”í•©ë‹ˆë‹¤.
     }
 
     /// <summary>
-    /// ¸¶¿ì½º Æ÷ÀÎÅÍ°¡ ÀÌ UI ¿ä¼Ò À§¿¡¼­ ¿òÁ÷ÀÏ ¶§ È£ÃâµË´Ï´Ù. (IPointerMoveHandler ÀÎÅÍÆäÀÌ½º ±¸Çö)
+    /// ë§ˆìš°ìŠ¤ í¬ì¸í„°ê°€ ì´ UI ìš”ì†Œ ìœ„ì—ì„œ ì›€ì§ì¼ ë•Œ í˜¸ì¶œë©ë‹ˆë‹¤. (IPointerMoveHandler ì¸í„°í˜ì´ìŠ¤ êµ¬í˜„)
     /// </summary>
-    /// <param name="eventData">ÀÌº¥Æ® µ¥ÀÌÅÍÀÔ´Ï´Ù.</param>
+    /// <param name="eventData">ì´ë²¤íŠ¸ ë°ì´í„°ì…ë‹ˆë‹¤.</param>
     public void OnPointerMove(PointerEventData eventData)
     {
         if (!enableHoverEffect) return;
 
-        // È­¸é ÁÂÇ¥(¸¶¿ì½º À§Ä¡)¿Í ±³Â÷ÇÏ´Â °¡Àå °¡±î¿î ±ÛÀÚÀÇ ÀÎµ¦½º¸¦ Ã£½À´Ï´Ù.
+        // í™”ë©´ ì¢Œí‘œ(ë§ˆìš°ìŠ¤ ìœ„ì¹˜)ì™€ êµì°¨í•˜ëŠ” ê°€ì¥ ê°€ê¹Œìš´ ê¸€ìì˜ ì¸ë±ìŠ¤ë¥¼ ì°¾ìŠµë‹ˆë‹¤.
         int charIndex = TMP_TextUtilities.FindIntersectingCharacter(m_textComponent, Input.mousePosition, null, true);
 
-        // Ã£Àº ±ÛÀÚ°¡ À¯È¿ÇÏ°í, ÀÌÀü°ú ´Ù¸¥ ±ÛÀÚÀÏ °æ¿ì È£¹ö ÀÎµ¦½º¸¦ ¾÷µ¥ÀÌÆ®ÇÕ´Ï´Ù.
+        // ì°¾ì€ ê¸€ìê°€ ìœ íš¨í•˜ê³ , ì´ì „ê³¼ ë‹¤ë¥¸ ê¸€ìì¼ ê²½ìš° í˜¸ë²„ ì¸ë±ìŠ¤ë¥¼ ì—…ë°ì´íŠ¸í•©ë‹ˆë‹¤.
         if (charIndex != -1 && charIndex < m_textComponent.textInfo.characterCount)
         {
             if (hoveredCharIndex != charIndex)
@@ -396,7 +396,7 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
         }
         else
         {
-            hoveredCharIndex = -1; // À¯È¿ÇÏÁö ¾ÊÀ¸¸é È£¹ö¸¦ ÇØÁ¦ÇÕ´Ï´Ù.
+            hoveredCharIndex = -1; // ìœ íš¨í•˜ì§€ ì•Šìœ¼ë©´ í˜¸ë²„ë¥¼ í•´ì œí•©ë‹ˆë‹¤.
         }
     }
 
@@ -407,39 +407,39 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
     // =================================================================================
 
     /// <summary>
-    /// [¼öÁ¤µÊ] »õ·Î¿î ÅØ½ºÆ®¸¦ ¼³Á¤ÇÏ°í ¾Ö´Ï¸ŞÀÌ¼ÇÀ» Ã³À½ºÎÅÍ Àç»ıÇÕ´Ï´Ù.
-    /// ÅØ½ºÆ® º¯°æ ½Ã ¸ğµç µ¥ÀÌÅÍ¸¦ ¾ÈÁ¤ÀûÀ¸·Î ÃÊ±âÈ­ÇÏ°í ´Ù½Ã ½ÃÀÛÇÏµµ·Ï °³¼±µÇ¾ú½À´Ï´Ù.
+    /// [ìˆ˜ì •ë¨] ìƒˆë¡œìš´ í…ìŠ¤íŠ¸ë¥¼ ì„¤ì •í•˜ê³  ì• ë‹ˆë©”ì´ì…˜ì„ ì²˜ìŒë¶€í„° ì¬ìƒí•©ë‹ˆë‹¤.
+    /// í…ìŠ¤íŠ¸ ë³€ê²½ ì‹œ ëª¨ë“  ë°ì´í„°ë¥¼ ì•ˆì •ì ìœ¼ë¡œ ì´ˆê¸°í™”í•˜ê³  ë‹¤ì‹œ ì‹œì‘í•˜ë„ë¡ ê°œì„ ë˜ì—ˆìŠµë‹ˆë‹¤.
     /// </summary>
-    /// <param name="taggedText">¾Ö´Ï¸ŞÀÌ¼Ç ÅÂ±×°¡ Æ÷ÇÔµÈ ÅØ½ºÆ®ÀÔ´Ï´Ù.</param>
+    /// <param name="taggedText">ì• ë‹ˆë©”ì´ì…˜ íƒœê·¸ê°€ í¬í•¨ëœ í…ìŠ¤íŠ¸ì…ë‹ˆë‹¤.</param>
     public void SetText(string taggedText)
     {
-        // ÀÌÀü ¾Ö´Ï¸ŞÀÌ¼Ç ¼¼±×¸ÕÆ® Á¤º¸¸¦ ÃÊ±âÈ­ÇÕ´Ï´Ù.
+        // ì´ì „ ì• ë‹ˆë©”ì´ì…˜ ì„¸ê·¸ë¨¼íŠ¸ ì •ë³´ë¥¼ ì´ˆê¸°í™”í•©ë‹ˆë‹¤.
         animationSegments.Clear();
 
-        // ÅÂ±×¸¦ ÆÄ½ÌÇÏ¿© ¼ø¼ö ÅØ½ºÆ®¸¦ ÃßÃâÇÕ´Ï´Ù.
+        // íƒœê·¸ë¥¼ íŒŒì‹±í•˜ì—¬ ìˆœìˆ˜ í…ìŠ¤íŠ¸ë¥¼ ì¶”ì¶œí•©ë‹ˆë‹¤.
         string cleanText = ParseTaggedText(taggedText);
 
-        // TextMeshPro ÄÄÆ÷³ÍÆ®ÀÇ ÅØ½ºÆ®¸¦ ¼³Á¤ÇÕ´Ï´Ù.
+        // TextMeshPro ì»´í¬ë„ŒíŠ¸ì˜ í…ìŠ¤íŠ¸ë¥¼ ì„¤ì •í•©ë‹ˆë‹¤.
         m_textComponent.text = cleanText;
 
-        // º¯°æµÈ ÅØ½ºÆ®¸¦ m_previousText¿¡ ÀúÀåÇÏ¿©, Update()¿¡¼­ ºÒÇÊ¿äÇÑ Àç½ÇÇàÀ» ¹æÁöÇÕ´Ï´Ù.
+        // ë³€ê²½ëœ í…ìŠ¤íŠ¸ë¥¼ m_previousTextì— ì €ì¥í•˜ì—¬, Update()ì—ì„œ ë¶ˆí•„ìš”í•œ ì¬ì‹¤í–‰ì„ ë°©ì§€í•©ë‹ˆë‹¤.
         m_previousText = cleanText;
 
-        // ¾Ö´Ï¸ŞÀÌ¼ÇÀ» Ã³À½ºÎÅÍ ´Ù½Ã ½ÃÀÛÇÕ´Ï´Ù. Play() ³»ºÎ¿¡¼­ Stop()ÀÌ È£ÃâµÇ¾î ±âÁ¸ »óÅÂ¸¦ Á¤¸®ÇÕ´Ï´Ù.
+        // ì• ë‹ˆë©”ì´ì…˜ì„ ì²˜ìŒë¶€í„° ë‹¤ì‹œ ì‹œì‘í•©ë‹ˆë‹¤. Play() ë‚´ë¶€ì—ì„œ Stop()ì´ í˜¸ì¶œë˜ì–´ ê¸°ì¡´ ìƒíƒœë¥¼ ì •ë¦¬í•©ë‹ˆë‹¤.
         Play();
     }
 
     /// <summary>
-    /// ÇöÀç ÅØ½ºÆ®·Î ¾Ö´Ï¸ŞÀÌ¼ÇÀ» ½ÃÀÛÇÏ°Å³ª Àç½ÃÀÛÇÕ´Ï´Ù.
+    /// í˜„ì¬ í…ìŠ¤íŠ¸ë¡œ ì• ë‹ˆë©”ì´ì…˜ì„ ì‹œì‘í•˜ê±°ë‚˜ ì¬ì‹œì‘í•©ë‹ˆë‹¤.
     /// </summary>
     public void Play()
     {
-        Stop(); // ±âÁ¸ ¾Ö´Ï¸ŞÀÌ¼ÇÀÌ ÀÖ´Ù¸é ÁßÁöÇÕ´Ï´Ù.
+        Stop(); // ê¸°ì¡´ ì• ë‹ˆë©”ì´ì…˜ì´ ìˆë‹¤ë©´ ì¤‘ì§€í•©ë‹ˆë‹¤.
         originalVertices = null;
         originalColors = null;
-        OnAnimationStart?.Invoke(); // ½ÃÀÛ ÀÌº¥Æ®¸¦ È£ÃâÇÕ´Ï´Ù.
+        OnAnimationStart?.Invoke(); // ì‹œì‘ ì´ë²¤íŠ¸ë¥¼ í˜¸ì¶œí•©ë‹ˆë‹¤.
 
-        // Typing È¿°ú´Â ´Ù¸¥ ¾Ö´Ï¸ŞÀÌ¼Ç°ú µ¶¸³ÀûÀ¸·Î ÀÛµ¿ÇÏ´Â Æ¯¼ö È¿°ú·Î Ã³¸®ÇÕ´Ï´Ù.
+        // Typing íš¨ê³¼ëŠ” ë‹¤ë¥¸ ì• ë‹ˆë©”ì´ì…˜ê³¼ ë…ë¦½ì ìœ¼ë¡œ ì‘ë™í•˜ëŠ” íŠ¹ìˆ˜ íš¨ê³¼ë¡œ ì²˜ë¦¬í•©ë‹ˆë‹¤.
         if (defaultAnimationType == AnimationType.Typing)
         {
             animationCoroutine = StartCoroutine(TypingEffect());
@@ -450,7 +450,7 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
         animationStartTime = Time.time;
         StartCoroutine(ForceUpdateAndStoreMeshData());
 
-        // 1È¸¼º ¾Ö´Ï¸ŞÀÌ¼Ç(FadeIn µî)ÀÌ ÀÖ´ÂÁö È®ÀÎÇÏ°í, ÀÖ´Ù¸é ¿Ï·á ½ÃÁ¡À» Ã¼Å©ÇÏ´Â ÄÚ·çÆ¾À» ½ÇÇàÇÕ´Ï´Ù.
+        // 1íšŒì„± ì• ë‹ˆë©”ì´ì…˜(FadeIn ë“±)ì´ ìˆëŠ”ì§€ í™•ì¸í•˜ê³ , ìˆë‹¤ë©´ ì™„ë£Œ ì‹œì ì„ ì²´í¬í•˜ëŠ” ì½”ë£¨í‹´ì„ ì‹¤í–‰í•©ë‹ˆë‹¤.
         if (HasOneShotAnimation())
         {
             animationCoroutine = StartCoroutine(CheckForCompletion());
@@ -458,7 +458,7 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
     }
 
     /// <summary>
-    /// ÇöÀç Àç»ı ÁßÀÎ ¸ğµç ¾Ö´Ï¸ŞÀÌ¼ÇÀ» ÁßÁöÇÏ°í ÅØ½ºÆ®¸¦ ¿ø»óÅÂ·Î º¹±¸ÇÕ´Ï´Ù.
+    /// í˜„ì¬ ì¬ìƒ ì¤‘ì¸ ëª¨ë“  ì• ë‹ˆë©”ì´ì…˜ì„ ì¤‘ì§€í•˜ê³  í…ìŠ¤íŠ¸ë¥¼ ì›ìƒíƒœë¡œ ë³µêµ¬í•©ë‹ˆë‹¤.
     /// </summary>
     public void Stop()
     {
@@ -477,79 +477,79 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
     // =================================================================================
 
     /// <summary>
-    /// ÅÂ±×°¡ Æ÷ÇÔµÈ ÅØ½ºÆ®¸¦ ÆÄ½ÌÇÏ¿© ¼ø¼ö ÅØ½ºÆ®¿Í ¾Ö´Ï¸ŞÀÌ¼Ç ¼¼±×¸ÕÆ® Á¤º¸¸¦ ºĞ¸®ÇÕ´Ï´Ù.
+    /// íƒœê·¸ê°€ í¬í•¨ëœ í…ìŠ¤íŠ¸ë¥¼ íŒŒì‹±í•˜ì—¬ ìˆœìˆ˜ í…ìŠ¤íŠ¸ì™€ ì• ë‹ˆë©”ì´ì…˜ ì„¸ê·¸ë¨¼íŠ¸ ì •ë³´ë¥¼ ë¶„ë¦¬í•©ë‹ˆë‹¤.
     /// </summary>
-    /// <param name="taggedText">ÅÂ±×°¡ Æ÷ÇÔµÈ ¿øº» ÅØ½ºÆ®ÀÔ´Ï´Ù.</param>
-    /// <returns>ÅÂ±×°¡ Á¦°ÅµÈ ¼ø¼ö ÅØ½ºÆ®¸¦ ¹İÈ¯ÇÕ´Ï´Ù.</returns>
+    /// <param name="taggedText">íƒœê·¸ê°€ í¬í•¨ëœ ì›ë³¸ í…ìŠ¤íŠ¸ì…ë‹ˆë‹¤.</param>
+    /// <returns>íƒœê·¸ê°€ ì œê±°ëœ ìˆœìˆ˜ í…ìŠ¤íŠ¸ë¥¼ ë°˜í™˜í•©ë‹ˆë‹¤.</returns>
     private string ParseTaggedText(string taggedText)
     {
         if (string.IsNullOrEmpty(taggedText)) return string.Empty;
 
-        // Á¤±Ô½Ä ÆĞÅÏ: <ÅÂ±×>(³»¿ë)</ÅÂ±×>
+        // ì •ê·œì‹ íŒ¨í„´: <íƒœê·¸>(ë‚´ìš©)</íƒœê·¸>
         string pattern = @"<(\w+)>(.*?)</\1>";
         StringBuilder cleanTextBuilder = new StringBuilder();
-        int lastIndex = 0; // ¸¶Áö¸·À¸·Î Ã³¸®µÈ ÅØ½ºÆ®ÀÇ ÀÎµ¦½º
+        int lastIndex = 0; // ë§ˆì§€ë§‰ìœ¼ë¡œ ì²˜ë¦¬ëœ í…ìŠ¤íŠ¸ì˜ ì¸ë±ìŠ¤
 
         foreach (Match match in Regex.Matches(taggedText, pattern))
         {
-            // ÅÂ±× ÀÌÀüÀÇ ¼ø¼ö ÅØ½ºÆ®¸¦ Ãß°¡
+            // íƒœê·¸ ì´ì „ì˜ ìˆœìˆ˜ í…ìŠ¤íŠ¸ë¥¼ ì¶”ê°€
             cleanTextBuilder.Append(taggedText.Substring(lastIndex, match.Index - lastIndex));
 
-            string tagName = match.Groups[1].Value.ToLower(); // ÅÂ±× ÀÌ¸§ (¼Ò¹®ÀÚ)
-            string content = match.Groups[2].Value; // ÅÂ±× ¾ÈÀÇ ³»¿ë
+            string tagName = match.Groups[1].Value.ToLower(); // íƒœê·¸ ì´ë¦„ (ì†Œë¬¸ì)
+            string content = match.Groups[2].Value; // íƒœê·¸ ì•ˆì˜ ë‚´ìš©
 
             if (tagName == "typing")
             {
-                Debug.LogWarning("[ProTextAnimator] <typing> ÅÂ±×´Â Áö¿øÇÏÁö ¾Ê½À´Ï´Ù. ´ë½Å 'Default Animation Type'À» »ç¿ëÇØÁÖ¼¼¿ä.");
-                cleanTextBuilder.Append(content); // Å¸ÀÌÇÎ ÅÂ±×´Â ¹«½ÃÇÏ°í ³»¿ë¸¸ Ãß°¡
+                Debug.LogWarning("[ProTextAnimator] <typing> íƒœê·¸ëŠ” ì§€ì›í•˜ì§€ ì•ŠìŠµë‹ˆë‹¤. ëŒ€ì‹  'Default Animation Type'ì„ ì‚¬ìš©í•´ì£¼ì„¸ìš”.");
+                cleanTextBuilder.Append(content); // íƒ€ì´í•‘ íƒœê·¸ëŠ” ë¬´ì‹œí•˜ê³  ë‚´ìš©ë§Œ ì¶”ê°€
                 lastIndex = match.Index + match.Length;
                 continue;
             }
 
-            AnimationType type = ToAnimationType(tagName); // ÅÂ±× ÀÌ¸§À» AnimationTypeÀ¸·Î º¯È¯
+            AnimationType type = ToAnimationType(tagName); // íƒœê·¸ ì´ë¦„ì„ AnimationTypeìœ¼ë¡œ ë³€í™˜
 
             if (type != AnimationType.None)
             {
-                int startIndex = cleanTextBuilder.Length; // ÇöÀç±îÁöÀÇ ¼ø¼ö ÅØ½ºÆ® ±æÀÌ°¡ ½ÃÀÛ ÀÎµ¦½º
-                string cleanContent = Regex.Replace(content, "<.*?>", String.Empty); // ÅÂ±× ¾ÈÀÇ ³»¿ë¿¡¼­ ÁßÃ¸ ÅÂ±× Á¦°Å
-                int endIndex = startIndex + cleanContent.Length; // ³¡ ÀÎµ¦½º °è»ê
+                int startIndex = cleanTextBuilder.Length; // í˜„ì¬ê¹Œì§€ì˜ ìˆœìˆ˜ í…ìŠ¤íŠ¸ ê¸¸ì´ê°€ ì‹œì‘ ì¸ë±ìŠ¤
+                string cleanContent = Regex.Replace(content, "<.*?>", String.Empty); // íƒœê·¸ ì•ˆì˜ ë‚´ìš©ì—ì„œ ì¤‘ì²© íƒœê·¸ ì œê±°
+                int endIndex = startIndex + cleanContent.Length; // ë ì¸ë±ìŠ¤ ê³„ì‚°
                 animationSegments.Add(new AnimationSegment { Type = type, StartIndex = startIndex, EndIndex = endIndex });
             }
 
-            cleanTextBuilder.Append(content); // (ÁßÃ¸ ÅÂ±× ÆÄ½ÌÀ» À§ÇØ ¿øº» content¸¦ ÀÏ´Ü Ãß°¡)
-            lastIndex = match.Index + match.Length; // ´ÙÀ½ °Ë»ö À§Ä¡ ¾÷µ¥ÀÌÆ®
+            cleanTextBuilder.Append(content); // (ì¤‘ì²© íƒœê·¸ íŒŒì‹±ì„ ìœ„í•´ ì›ë³¸ contentë¥¼ ì¼ë‹¨ ì¶”ê°€)
+            lastIndex = match.Index + match.Length; // ë‹¤ìŒ ê²€ìƒ‰ ìœ„ì¹˜ ì—…ë°ì´íŠ¸
         }
 
-        // ¸¶Áö¸· ÅÂ±× ÀÌÈÄÀÇ ³ª¸ÓÁö ÅØ½ºÆ® Ãß°¡
+        // ë§ˆì§€ë§‰ íƒœê·¸ ì´í›„ì˜ ë‚˜ë¨¸ì§€ í…ìŠ¤íŠ¸ ì¶”ê°€
         cleanTextBuilder.Append(taggedText.Substring(lastIndex));
 
-        // ÃÖÁ¾ÀûÀ¸·Î ºôµåµÈ ÅØ½ºÆ®¿¡¼­ ¸ğµç ÅÂ±×¸¦ Á¦°ÅÇÏ¿© ¼ø¼ö ÅØ½ºÆ®¸¸ ¹İÈ¯
+        // ìµœì¢…ì ìœ¼ë¡œ ë¹Œë“œëœ í…ìŠ¤íŠ¸ì—ì„œ ëª¨ë“  íƒœê·¸ë¥¼ ì œê±°í•˜ì—¬ ìˆœìˆ˜ í…ìŠ¤íŠ¸ë§Œ ë°˜í™˜
         return Regex.Replace(cleanTextBuilder.ToString(), "<.*?>", string.Empty);
     }
 
     /// <summary>
-    /// Æ¯Á¤ ÀÎµ¦½ºÀÇ ±ÛÀÚ¿¡ ÁöÁ¤µÈ ¾Ö´Ï¸ŞÀÌ¼Ç È¿°ú¸¦ Àû¿ëÇÕ´Ï´Ù.
+    /// íŠ¹ì • ì¸ë±ìŠ¤ì˜ ê¸€ìì— ì§€ì •ëœ ì• ë‹ˆë©”ì´ì…˜ íš¨ê³¼ë¥¼ ì ìš©í•©ë‹ˆë‹¤.
     /// </summary>
-    /// <param name="charIndex">±ÛÀÚ ÀÎµ¦½ºÀÔ´Ï´Ù.</param>
-    /// <param name="animType">Àû¿ëÇÒ ¾Ö´Ï¸ŞÀÌ¼Ç Å¸ÀÔÀÔ´Ï´Ù.</param>
-    /// <param name="textInfo">TMP_TextInfo °´Ã¼ÀÔ´Ï´Ù.</param>
-    /// <param name="vertices">¼öÁ¤ÇÒ Á¤Á¡ ¹è¿­ÀÔ´Ï´Ù.</param>
-    /// <param name="colors">¼öÁ¤ÇÒ »ö»ó ¹è¿­ÀÔ´Ï´Ù.</param>
-    /// <param name="isHoverEffect">È£¹ö È¿°úÀÎÁö ¿©ºÎÀÔ´Ï´Ù. È£¹ö È¿°ú´Â ÀÏºÎ ÆÄ¶ó¹ÌÅÍ¸¦ ´Ù¸£°Ô »ç¿ëÇÕ´Ï´Ù.</param>
+    /// <param name="charIndex">ê¸€ì ì¸ë±ìŠ¤ì…ë‹ˆë‹¤.</param>
+    /// <param name="animType">ì ìš©í•  ì• ë‹ˆë©”ì´ì…˜ íƒ€ì…ì…ë‹ˆë‹¤.</param>
+    /// <param name="textInfo">TMP_TextInfo ê°ì²´ì…ë‹ˆë‹¤.</param>
+    /// <param name="vertices">ìˆ˜ì •í•  ì •ì  ë°°ì—´ì…ë‹ˆë‹¤.</param>
+    /// <param name="colors">ìˆ˜ì •í•  ìƒ‰ìƒ ë°°ì—´ì…ë‹ˆë‹¤.</param>
+    /// <param name="isHoverEffect">í˜¸ë²„ íš¨ê³¼ì¸ì§€ ì—¬ë¶€ì…ë‹ˆë‹¤. í˜¸ë²„ íš¨ê³¼ëŠ” ì¼ë¶€ íŒŒë¼ë¯¸í„°ë¥¼ ë‹¤ë¥´ê²Œ ì‚¬ìš©í•©ë‹ˆë‹¤.</param>
     private void ApplyAnimationToCharacter(int charIndex, AnimationType animType, TMP_TextInfo textInfo, Vector3[] vertices, Color32[] colors, bool isHoverEffect)
     {
         if (charIndex >= textInfo.characterCount) return;
 
         var charInfo = textInfo.characterInfo[charIndex];
-        if (!charInfo.isVisible) return; // º¸ÀÌÁö ¾Ê´Â ±ÛÀÚ(°ø¹é µî)´Â °Ç³Ê¶İ´Ï´Ù.
+        if (!charInfo.isVisible) return; // ë³´ì´ì§€ ì•ŠëŠ” ê¸€ì(ê³µë°± ë“±)ëŠ” ê±´ë„ˆëœë‹ˆë‹¤.
 
-        int vertexIndex = charInfo.vertexIndex; // ±ÛÀÚÀÇ Ã¹ ¹øÂ° Á¤Á¡ ÀÎµ¦½º
-        // ±ÛÀÚÀÇ Áß½ÉÁ¡ °è»ê
+        int vertexIndex = charInfo.vertexIndex; // ê¸€ìì˜ ì²« ë²ˆì§¸ ì •ì  ì¸ë±ìŠ¤
+        // ê¸€ìì˜ ì¤‘ì‹¬ì  ê³„ì‚°
         Vector3 center = (vertices[vertexIndex + 0] + vertices[vertexIndex + 2]) / 2;
 
         switch (animType)
         {
-            // ¹İº¹ ¾Ö´Ï¸ŞÀÌ¼Ç
+            // ë°˜ë³µ ì• ë‹ˆë©”ì´ì…˜
             case AnimationType.Wave: ApplyWave(vertices, vertexIndex, charIndex); break;
             case AnimationType.Jitter: ApplyJitter(vertices, vertexIndex, charIndex); break;
             case AnimationType.Pulse: ApplyPulse(vertices, vertexIndex, center, charIndex, isHoverEffect); break;
@@ -560,7 +560,7 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
             case AnimationType.GradientSweep: ApplyGradientSweep(colors, vertexIndex, center); break;
             case AnimationType.Skew: ApplySkew(vertices, vertexIndex, charIndex); break;
 
-            // 1È¸¼º µîÀå ¾Ö´Ï¸ŞÀÌ¼Ç (È£¹ö È¿°ú·Î´Â ÀÛµ¿ÇÏÁö ¾ÊÀ½)
+            // 1íšŒì„± ë“±ì¥ ì• ë‹ˆë©”ì´ì…˜ (í˜¸ë²„ íš¨ê³¼ë¡œëŠ” ì‘ë™í•˜ì§€ ì•ŠìŒ)
             case AnimationType.FadeIn: if (!isHoverEffect) ApplyFadeIn(colors, vertexIndex, charIndex); break;
             case AnimationType.SlideIn: if (!isHoverEffect) ApplySlideIn(vertices, colors, vertexIndex, charIndex); break;
             case AnimationType.SpinIn: if (!isHoverEffect) ApplySpinIn(vertices, colors, vertexIndex, center, charIndex); break;
@@ -568,7 +568,7 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
     }
 
     /// <summary>
-    /// ÅØ½ºÆ®ÀÇ ¸ğµç ¾Ö´Ï¸ŞÀÌ¼Ç È¿°ú¸¦ Á¦°ÅÇÏ°í ¿øº» »óÅÂ·Î µÇµ¹¸³´Ï´Ù.
+    /// í…ìŠ¤íŠ¸ì˜ ëª¨ë“  ì• ë‹ˆë©”ì´ì…˜ íš¨ê³¼ë¥¼ ì œê±°í•˜ê³  ì›ë³¸ ìƒíƒœë¡œ ë˜ëŒë¦½ë‹ˆë‹¤.
     /// </summary>
     private void ResetText()
     {
@@ -576,30 +576,30 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
 
         if (defaultAnimationType == AnimationType.Typing)
         {
-            m_textComponent.maxVisibleCharacters = int.MaxValue; // Å¸ÀÌÇÎ ÁßÀÌ¾ú´Ù¸é ¸ğµç ±ÛÀÚ Ç¥½Ã
+            m_textComponent.maxVisibleCharacters = int.MaxValue; // íƒ€ì´í•‘ ì¤‘ì´ì—ˆë‹¤ë©´ ëª¨ë“  ê¸€ì í‘œì‹œ
         }
 
-        if (originalVertices == null || originalColors == null) return; // ¿øº» µ¥ÀÌÅÍ°¡ ¾øÀ¸¸é º¹±¸ ºÒ°¡
+        if (originalVertices == null || originalColors == null) return; // ì›ë³¸ ë°ì´í„°ê°€ ì—†ìœ¼ë©´ ë³µêµ¬ ë¶ˆê°€
 
         m_textComponent.ForceMeshUpdate();
         var textInfo = m_textComponent.textInfo;
         if (textInfo.characterCount == 0 || textInfo.meshInfo.Length == 0) return;
 
         var meshInfo = textInfo.meshInfo[0];
-        if (meshInfo.vertices.Length != originalVertices.Length) return; // ¿øº»°ú ÇöÀç ¸Ş½¬°¡ ´Ù¸£¸é Áß´Ü
+        if (meshInfo.vertices.Length != originalVertices.Length) return; // ì›ë³¸ê³¼ í˜„ì¬ ë©”ì‰¬ê°€ ë‹¤ë¥´ë©´ ì¤‘ë‹¨
 
-        // ¿øº» Á¤Á¡°ú »ö»óÀ¸·Î º¹±¸
+        // ì›ë³¸ ì •ì ê³¼ ìƒ‰ìƒìœ¼ë¡œ ë³µêµ¬
         meshInfo.mesh.vertices = originalVertices;
         meshInfo.mesh.colors32 = originalColors;
-        m_textComponent.UpdateGeometry(meshInfo.mesh, 0); // ¸Ş½¬ ¾÷µ¥ÀÌÆ®
+        m_textComponent.UpdateGeometry(meshInfo.mesh, 0); // ë©”ì‰¬ ì—…ë°ì´íŠ¸
     }
 
     /// <summary>
-    /// Æ¯Á¤ ±ÛÀÚÀÇ Á¤Á¡ À§Ä¡¸¸ ¿øº» »óÅÂ·Î µÇµ¹¸³´Ï´Ù. (È£¹ö È¿°ú Àû¿ë Àü¿¡ È£ÃâµË´Ï´Ù.)
+    /// íŠ¹ì • ê¸€ìì˜ ì •ì  ìœ„ì¹˜ë§Œ ì›ë³¸ ìƒíƒœë¡œ ë˜ëŒë¦½ë‹ˆë‹¤. (í˜¸ë²„ íš¨ê³¼ ì ìš© ì „ì— í˜¸ì¶œë©ë‹ˆë‹¤.)
     /// </summary>
-    /// <param name="charIndex">¸®¼ÂÇÒ ±ÛÀÚÀÇ ÀÎµ¦½ºÀÔ´Ï´Ù.</param>
-    /// <param name="textInfo">TMP_TextInfo °´Ã¼ÀÔ´Ï´Ù.</param>
-    /// <param name="vertices">¼öÁ¤ÇÒ Á¤Á¡ ¹è¿­ÀÔ´Ï´Ù.</param>
+    /// <param name="charIndex">ë¦¬ì…‹í•  ê¸€ìì˜ ì¸ë±ìŠ¤ì…ë‹ˆë‹¤.</param>
+    /// <param name="textInfo">TMP_TextInfo ê°ì²´ì…ë‹ˆë‹¤.</param>
+    /// <param name="vertices">ìˆ˜ì •í•  ì •ì  ë°°ì—´ì…ë‹ˆë‹¤.</param>
     private void ResetCharacterVertices(int charIndex, TMP_TextInfo textInfo, Vector3[] vertices)
     {
         if (charIndex >= textInfo.characterCount) return;
@@ -607,7 +607,7 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
         if (!charInfo.isVisible) return;
         int vertexIndex = charInfo.vertexIndex;
 
-        // ÇØ´ç ±ÛÀÚÀÇ Á¤Á¡ 4°³¸¦ ¿øº» À§Ä¡·Î º¹±¸
+        // í•´ë‹¹ ê¸€ìì˜ ì •ì  4ê°œë¥¼ ì›ë³¸ ìœ„ì¹˜ë¡œ ë³µêµ¬
         for (int i = 0; i < 4; i++)
         {
             vertices[vertexIndex + i] = originalVertices[vertexIndex + i];
@@ -615,10 +615,10 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
     }
 
     /// <summary>
-    /// Æ¯Á¤ ±ÛÀÚ°¡ ÅÂ±×·Î °¨½ÎÀÎ ±¸°£¿¡ Æ÷ÇÔµÇ´ÂÁö È®ÀÎÇÕ´Ï´Ù.
+    /// íŠ¹ì • ê¸€ìê°€ íƒœê·¸ë¡œ ê°ì‹¸ì¸ êµ¬ê°„ì— í¬í•¨ë˜ëŠ”ì§€ í™•ì¸í•©ë‹ˆë‹¤.
     /// </summary>
-    /// <param name="charIndex">È®ÀÎÇÒ ±ÛÀÚÀÇ ÀÎµ¦½ºÀÔ´Ï´Ù.</param>
-    /// <returns>ÅÂ±× ±¸°£¿¡ Æ÷ÇÔµÇ¸é true¸¦ ¹İÈ¯ÇÕ´Ï´Ù.</returns>
+    /// <param name="charIndex">í™•ì¸í•  ê¸€ìì˜ ì¸ë±ìŠ¤ì…ë‹ˆë‹¤.</param>
+    /// <returns>íƒœê·¸ êµ¬ê°„ì— í¬í•¨ë˜ë©´ trueë¥¼ ë°˜í™˜í•©ë‹ˆë‹¤.</returns>
     private bool IsCharacterInTaggedSegment(int charIndex)
     {
         foreach (var segment in animationSegments)
@@ -632,10 +632,10 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
     }
 
     /// <summary>
-    /// Æ¯Á¤ ±ÛÀÚ°¡ 1È¸¼º ¾Ö´Ï¸ŞÀÌ¼Ç ÅÂ±× ±¸°£¿¡ ÀÖ´ÂÁö È®ÀÎÇÕ´Ï´Ù.
+    /// íŠ¹ì • ê¸€ìê°€ 1íšŒì„± ì• ë‹ˆë©”ì´ì…˜ íƒœê·¸ êµ¬ê°„ì— ìˆëŠ”ì§€ í™•ì¸í•©ë‹ˆë‹¤.
     /// </summary>
-    /// <param name="charIndex">È®ÀÎÇÒ ±ÛÀÚÀÇ ÀÎµ¦½ºÀÔ´Ï´Ù.</param>
-    /// <returns>1È¸¼º ¾Ö´Ï¸ŞÀÌ¼Ç ÅÂ±× ±¸°£¿¡ Æ÷ÇÔµÇ¸é true¸¦ ¹İÈ¯ÇÕ´Ï´Ù.</returns>
+    /// <param name="charIndex">í™•ì¸í•  ê¸€ìì˜ ì¸ë±ìŠ¤ì…ë‹ˆë‹¤.</param>
+    /// <returns>1íšŒì„± ì• ë‹ˆë©”ì´ì…˜ íƒœê·¸ êµ¬ê°„ì— í¬í•¨ë˜ë©´ trueë¥¼ ë°˜í™˜í•©ë‹ˆë‹¤.</returns>
     private bool IsCharacterInTaggedSegmentWithOneShot(int charIndex)
     {
         foreach (var segment in animationSegments)
@@ -649,29 +649,29 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
     }
 
     /// <summary>
-    /// ¹®ÀÚ¿­ ÇüÅÂÀÇ ÅÂ±× ÀÌ¸§À» AnimationType ¿­°ÅÇüÀ¸·Î º¯È¯ÇÕ´Ï´Ù.
+    /// ë¬¸ìì—´ í˜•íƒœì˜ íƒœê·¸ ì´ë¦„ì„ AnimationType ì—´ê±°í˜•ìœ¼ë¡œ ë³€í™˜í•©ë‹ˆë‹¤.
     /// </summary>
-    /// <param name="tagName">º¯È¯ÇÒ ÅÂ±× ÀÌ¸§ÀÔ´Ï´Ù.</param>
-    /// <returns>º¯È¯µÈ AnimationTypeÀ» ¹İÈ¯ÇÕ´Ï´Ù. ½ÇÆĞ ½Ã None ¹İÈ¯.</returns>
+    /// <param name="tagName">ë³€í™˜í•  íƒœê·¸ ì´ë¦„ì…ë‹ˆë‹¤.</param>
+    /// <returns>ë³€í™˜ëœ AnimationTypeì„ ë°˜í™˜í•©ë‹ˆë‹¤. ì‹¤íŒ¨ ì‹œ None ë°˜í™˜.</returns>
     private AnimationType ToAnimationType(string tagName)
     {
         try
         {
-            // ÅÂ±× ÀÌ¸§ÀÇ Ã¹ ±ÛÀÚ¸¦ ´ë¹®ÀÚ·Î º¯°æ (e.g., "wave" -> "Wave")
+            // íƒœê·¸ ì´ë¦„ì˜ ì²« ê¸€ìë¥¼ ëŒ€ë¬¸ìë¡œ ë³€ê²½ (e.g., "wave" -> "Wave")
             string enumName = char.ToUpper(tagName[0]) + tagName.Substring(1);
             return (AnimationType)Enum.Parse(typeof(AnimationType), enumName);
         }
         catch (ArgumentException)
         {
-            Debug.LogWarning($"[ProTextAnimator] ¾Ë ¼ö ¾ø´Â ÅÂ±×: <{tagName}>. ¹«½ÃÇÕ´Ï´Ù.");
+            Debug.LogWarning($"[ProTextAnimator] ì•Œ ìˆ˜ ì—†ëŠ” íƒœê·¸: <{tagName}>. ë¬´ì‹œí•©ë‹ˆë‹¤.");
             return AnimationType.None;
         }
     }
 
     /// <summary>
-    /// ÇöÀç ¼³Á¤µÈ ¾Ö´Ï¸ŞÀÌ¼Ç Áß¿¡ 1È¸¼º(µîÀå) ¾Ö´Ï¸ŞÀÌ¼ÇÀÌ Æ÷ÇÔµÇ¾î ÀÖ´ÂÁö È®ÀÎÇÕ´Ï´Ù.
+    /// í˜„ì¬ ì„¤ì •ëœ ì• ë‹ˆë©”ì´ì…˜ ì¤‘ì— 1íšŒì„±(ë“±ì¥) ì• ë‹ˆë©”ì´ì…˜ì´ í¬í•¨ë˜ì–´ ìˆëŠ”ì§€ í™•ì¸í•©ë‹ˆë‹¤.
     /// </summary>
-    /// <returns>1È¸¼º ¾Ö´Ï¸ŞÀÌ¼ÇÀÌ ÀÖÀ¸¸é true¸¦ ¹İÈ¯ÇÕ´Ï´Ù.</returns>
+    /// <returns>1íšŒì„± ì• ë‹ˆë©”ì´ì…˜ì´ ìˆìœ¼ë©´ trueë¥¼ ë°˜í™˜í•©ë‹ˆë‹¤.</returns>
     private bool HasOneShotAnimation()
     {
         if (IsOneShot(defaultAnimationType)) return true;
@@ -683,10 +683,10 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
     }
 
     /// <summary>
-    /// Æ¯Á¤ ¾Ö´Ï¸ŞÀÌ¼Ç Å¸ÀÔÀÌ 1È¸¼ºÀÎÁö È®ÀÎÇÏ´Â ÇïÆÛ ÇÔ¼öÀÔ´Ï´Ù.
+    /// íŠ¹ì • ì• ë‹ˆë©”ì´ì…˜ íƒ€ì…ì´ 1íšŒì„±ì¸ì§€ í™•ì¸í•˜ëŠ” í—¬í¼ í•¨ìˆ˜ì…ë‹ˆë‹¤.
     /// </summary>
-    /// <param name="type">È®ÀÎÇÒ ¾Ö´Ï¸ŞÀÌ¼Ç Å¸ÀÔÀÔ´Ï´Ù.</param>
-    /// <returns>1È¸¼ºÀÌ¸é true¸¦ ¹İÈ¯ÇÕ´Ï´Ù.</returns>
+    /// <param name="type">í™•ì¸í•  ì• ë‹ˆë©”ì´ì…˜ íƒ€ì…ì…ë‹ˆë‹¤.</param>
+    /// <returns>1íšŒì„±ì´ë©´ trueë¥¼ ë°˜í™˜í•©ë‹ˆë‹¤.</returns>
     private bool IsOneShot(AnimationType type)
     {
         return type == AnimationType.FadeIn || type == AnimationType.SlideIn || type == AnimationType.SpinIn;
@@ -698,34 +698,34 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
     #region Animation Implementations
     // =================================================================================
 
-    // --- ¹İº¹ ¾Ö´Ï¸ŞÀÌ¼Ç ---
+    // --- ë°˜ë³µ ì• ë‹ˆë©”ì´ì…˜ ---
 
     /// <summary>
-    /// Wave (¹°°á) È¿°ú Àû¿ë
+    /// Wave (ë¬¼ê²°) íš¨ê³¼ ì ìš©
     /// </summary>
     private void ApplyWave(Vector3[] vertices, int index, int charIndex)
     {
-        float effectiveAmplitude = waveAmplitude * m_effectiveScale; // È¯°æ ¹èÀ² Àû¿ë
+        float effectiveAmplitude = waveAmplitude * m_effectiveScale; // í™˜ê²½ ë°°ìœ¨ ì ìš©
         float yOffset = Mathf.Sin(Time.time * waveSpeed + charIndex * waveFrequency) * effectiveAmplitude;
         for (int i = 0; i < 4; i++) vertices[index + i] += new Vector3(0, yOffset, 0);
     }
 
     /// <summary>
-    /// Jitter (Èçµé¸²) È¿°ú Àû¿ë
+    /// Jitter (í”ë“¤ë¦¼) íš¨ê³¼ ì ìš©
     /// </summary>
     private void ApplyJitter(Vector3[] vertices, int index, int charIndex)
     {
-        float effectiveIntensity = jitterIntensity * m_effectiveScale; // È¯°æ ¹èÀ² Àû¿ë
+        float effectiveIntensity = jitterIntensity * m_effectiveScale; // í™˜ê²½ ë°°ìœ¨ ì ìš©
         float xOffset, yOffset;
         if (jitterPerFrame)
         {
-            // ¸Å ÇÁ·¹ÀÓ ¿ÏÀü ·£´ı
+            // ë§¤ í”„ë ˆì„ ì™„ì „ ëœë¤
             xOffset = Random.Range(-1f, 1f);
             yOffset = Random.Range(-1f, 1f);
         }
         else
         {
-            // Perlin Noise¸¦ »ç¿ëÇÑ ºÎµå·¯¿î ·£´ı
+            // Perlin Noiseë¥¼ ì‚¬ìš©í•œ ë¶€ë“œëŸ¬ìš´ ëœë¤
             xOffset = (Mathf.PerlinNoise(Time.time * 5f + charIndex, 0) * 2f - 1f);
             yOffset = (Mathf.PerlinNoise(0, Time.time * 5f + charIndex) * 2f - 1f);
         }
@@ -733,14 +733,14 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
     }
 
     /// <summary>
-    /// Pulse (¸Æ¹Ú) È¿°ú Àû¿ë
+    /// Pulse (ë§¥ë°•) íš¨ê³¼ ì ìš©
     /// </summary>
     private void ApplyPulse(Vector3[] vertices, int index, Vector3 center, int charIndex, bool isHover)
     {
         float magnitude = isHover ? (hoverMagnitude - 1f) : pulseMagnitude;
-        float speed = isHover ? pulseSpeed * 2f : pulseSpeed; // È£¹ö ½Ã ´õ ºü¸£°Ô
+        float speed = isHover ? pulseSpeed * 2f : pulseSpeed; // í˜¸ë²„ ì‹œ ë” ë¹ ë¥´ê²Œ
         float scale = 1.0f + Mathf.Sin(Time.time * speed + charIndex * 0.5f) * magnitude;
-        // Áß½ÉÁ¡À» ±âÁØÀ¸·Î È®´ë/Ãà¼Ò
+        // ì¤‘ì‹¬ì ì„ ê¸°ì¤€ìœ¼ë¡œ í™•ëŒ€/ì¶•ì†Œ
         for (int i = 0; i < 4; i++)
         {
             vertices[index + i] = (vertices[index + i] - center) * scale + center;
@@ -748,34 +748,34 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
     }
 
     /// <summary>
-    /// Rainbow (¹«Áö°³) È¿°ú Àû¿ë
+    /// Rainbow (ë¬´ì§€ê°œ) íš¨ê³¼ ì ìš©
     /// </summary>
     private void ApplyRainbow(Color32[] colors, int vertexIndex, int charIndex)
     {
-        // HSV »ö»ó °ø°£À» »ç¿ëÇÏ¿© »ö»óÀ» °è»ê (H °ª¸¸ º¯°æ)
+        // HSV ìƒ‰ìƒ ê³µê°„ì„ ì‚¬ìš©í•˜ì—¬ ìƒ‰ìƒì„ ê³„ì‚° (H ê°’ë§Œ ë³€ê²½)
         Color c = Color.HSVToRGB((Time.time * rainbowSpeed + charIndex * 0.1f) % 1f, 1f, 1f);
-        c.a = colors[vertexIndex].a / 255f; // ¿øº» ¾ËÆÄ°ª À¯Áö
+        c.a = colors[vertexIndex].a / 255f; // ì›ë³¸ ì•ŒíŒŒê°’ ìœ ì§€
         for (int i = 0; i < 4; i++) colors[vertexIndex + i] = (Color32)c;
     }
 
     /// <summary>
-    /// Bounce (ÅëÅë Æ¢±è) È¿°ú Àû¿ë
+    /// Bounce (í†µí†µ íŠ€ê¹€) íš¨ê³¼ ì ìš©
     /// </summary>
     private void ApplyBounce(Vector3[] vertices, int index, int charIndex, bool isHover)
     {
-        float effectiveAmplitude = (isHover ? hoverMagnitude * 10f : bounceAmplitude) * m_effectiveScale; // È¯°æ ¹èÀ² Àû¿ë
-        float yOffset = Mathf.Abs(Mathf.Sin(Time.time * bounceSpeed + charIndex * 0.5f)) * effectiveAmplitude; // Abs·Î Ç×»ó À§·Î Æ¢µµ·Ï
+        float effectiveAmplitude = (isHover ? hoverMagnitude * 10f : bounceAmplitude) * m_effectiveScale; // í™˜ê²½ ë°°ìœ¨ ì ìš©
+        float yOffset = Mathf.Abs(Mathf.Sin(Time.time * bounceSpeed + charIndex * 0.5f)) * effectiveAmplitude; // Absë¡œ í•­ìƒ ìœ„ë¡œ íŠ€ë„ë¡
         for (int i = 0; i < 4; i++) vertices[index + i] += new Vector3(0, yOffset, 0);
     }
 
     /// <summary>
-    /// Wobble (ºñÆ²°Å¸²) È¿°ú Àû¿ë
+    /// Wobble (ë¹„í‹€ê±°ë¦¼) íš¨ê³¼ ì ìš©
     /// </summary>
     private void ApplyWobble(Vector3[] vertices, int index, Vector3 center, int charIndex)
     {
         float angle = Mathf.Sin(Time.time * wobbleSpeed + charIndex * 0.5f) * wobbleAngle;
         Quaternion rotation = Quaternion.Euler(0, 0, angle);
-        // Áß½ÉÁ¡À» ±âÁØÀ¸·Î È¸Àü
+        // ì¤‘ì‹¬ì ì„ ê¸°ì¤€ìœ¼ë¡œ íšŒì „
         for (int i = 0; i < 4; i++)
         {
             vertices[index + i] = rotation * (vertices[index + i] - center) + center;
@@ -783,40 +783,40 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
     }
 
     /// <summary>
-    /// Glitch (±Û¸®Ä¡) È¿°ú Àû¿ë
+    /// Glitch (ê¸€ë¦¬ì¹˜) íš¨ê³¼ ì ìš©
     /// </summary>
     private void ApplyGlitch(Vector3[] vertices, int index, int charIndex)
     {
-        if (Random.value < glitchFrequency) // ³·Àº È®·ü·Î ¹ß»ı
+        if (Random.value < glitchFrequency) // ë‚®ì€ í™•ë¥ ë¡œ ë°œìƒ
         {
-            float effectiveIntensity = glitchIntensity * m_effectiveScale; // È¯°æ ¹èÀ² Àû¿ë
+            float effectiveIntensity = glitchIntensity * m_effectiveScale; // í™˜ê²½ ë°°ìœ¨ ì ìš©
             Vector3 offset = new Vector3(Random.Range(-1f, 1f), Random.Range(-1f, 1f), 0) * effectiveIntensity;
             for (int i = 0; i < 4; i++) vertices[index + i] += offset;
         }
     }
 
     /// <summary>
-    /// Gradient Sweep (±×¶óµ¥ÀÌ¼Ç ¾µ±â) È¿°ú Àû¿ë
+    /// Gradient Sweep (ê·¸ë¼ë°ì´ì…˜ ì“¸ê¸°) íš¨ê³¼ ì ìš©
     /// </summary>
     private void ApplyGradientSweep(Color32[] colors, int vertexIndex, Vector3 center)
     {
         float sweepPos = Time.time * gradientSpeed;
-        float charPos = (center.x - originalVertices[vertexIndex].x) / 100f; // (¿ùµå/·ÎÄÃ XÁÂÇ¥¿¡ µû¶ó À§Ä¡ °áÁ¤)
+        float charPos = (center.x - originalVertices[vertexIndex].x) / 100f; // (ì›”ë“œ/ë¡œì»¬ Xì¢Œí‘œì— ë”°ë¼ ìœ„ì¹˜ ê²°ì •)
         float gradientPos = Mathf.Repeat(sweepPos + charPos * gradientWidth, 1f);
         Color c = Color.Lerp(gradientColorA, gradientColorB, gradientPos);
-        c.a = colors[vertexIndex].a / 255f; // ¿øº» ¾ËÆÄ°ª À¯Áö
+        c.a = colors[vertexIndex].a / 255f; // ì›ë³¸ ì•ŒíŒŒê°’ ìœ ì§€
         for (int i = 0; i < 4; i++) colors[vertexIndex + i] = (Color32)c;
     }
 
     /// <summary>
-    /// Skew (±â¿ïÀÓ) È¿°ú Àû¿ë
+    /// Skew (ê¸°ìš¸ì„) íš¨ê³¼ ì ìš©
     /// </summary>
     private void ApplySkew(Vector3[] vertices, int index, int charIndex)
     {
-        float effectiveIntensity = skewIntensity * m_effectiveScale; // È¯°æ ¹èÀ² Àû¿ë
+        float effectiveIntensity = skewIntensity * m_effectiveScale; // í™˜ê²½ ë°°ìœ¨ ì ìš©
         float skewAmount = Mathf.Sin(Time.time * skewSpeed + charIndex * 0.5f) * effectiveIntensity;
         Vector3 offset = new Vector3(skewAmount, 0, 0);
-        // »ó´Ü Á¤Á¡(1, 2)°ú ÇÏ´Ü Á¤Á¡(0, 3)À» ¹İ´ë ¹æÇâÀ¸·Î ¹Ğ¾î ±â¿ïÀÓ
+        // ìƒë‹¨ ì •ì (1, 2)ê³¼ í•˜ë‹¨ ì •ì (0, 3)ì„ ë°˜ëŒ€ ë°©í–¥ìœ¼ë¡œ ë°€ì–´ ê¸°ìš¸ì„
         vertices[index + 1] += offset; // Top-Left
         vertices[index + 2] += offset; // Top-Right
         vertices[index + 0] -= offset; // Bottom-Left
@@ -824,43 +824,43 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
     }
 
 
-    // --- 1È¸¼º µîÀå ¾Ö´Ï¸ŞÀÌ¼Ç ---
+    // --- 1íšŒì„± ë“±ì¥ ì• ë‹ˆë©”ì´ì…˜ ---
 
     /// <summary>
-    /// Fade In (ÆäÀÌµå ÀÎ) È¿°ú Àû¿ë
+    /// Fade In (í˜ì´ë“œ ì¸) íš¨ê³¼ ì ìš©
     /// </summary>
     private void ApplyFadeIn(Color32[] colors, int vertexIndex, int charIndex)
     {
         byte originalAlpha = originalColors[vertexIndex].a;
         if (originalAlpha == 0) return;
 
-        float charStartTime = charIndex * fadeInDelay; // ±ÛÀÚ¸¶´Ù ½ÃÀÛ ½Ã°£ Â÷µî
+        float charStartTime = charIndex * fadeInDelay; // ê¸€ìë§ˆë‹¤ ì‹œì‘ ì‹œê°„ ì°¨ë“±
         float elapsedTime = Time.time - (animationStartTime + charStartTime);
         float t = Mathf.Clamp01(elapsedTime / fadeInDuration);
-        float progress = EasingFunctions.Apply(fadeInEase, t); // ÀÌÂ¡ Àû¿ë
+        float progress = EasingFunctions.Apply(fadeInEase, t); // ì´ì§• ì ìš©
 
         byte alpha = (byte)(progress * originalAlpha);
         for (int i = 0; i < 4; i++) colors[vertexIndex + i].a = alpha;
     }
 
     /// <summary>
-    /// Slide In (½½¶óÀÌµå ÀÎ) È¿°ú Àû¿ë
+    /// Slide In (ìŠ¬ë¼ì´ë“œ ì¸) íš¨ê³¼ ì ìš©
     /// </summary>
     private void ApplySlideIn(Vector3[] vertices, Color32[] colors, int vertexIndex, int charIndex)
     {
         float charStartTime = charIndex * slideInDelay;
         float elapsedTime = Time.time - (animationStartTime + charStartTime);
         float t = Mathf.Clamp01(elapsedTime / slideInDuration);
-        float progress = EasingFunctions.Apply(slideInEase, t, slideInAnticipation); // ÀÌÂ¡ Àû¿ë (Anticipation °ª Àü´Ş)
+        float progress = EasingFunctions.Apply(slideInEase, t, slideInAnticipation); // ì´ì§• ì ìš© (Anticipation ê°’ ì „ë‹¬)
 
-        // Alpha (ÆäÀÌµåÀÎµµ µ¿½Ã¿¡ Àû¿ë)
+        // Alpha (í˜ì´ë“œì¸ë„ ë™ì‹œì— ì ìš©)
         byte originalAlpha = originalColors[vertexIndex].a;
         byte alpha = (byte)(progress * originalAlpha);
         for (int i = 0; i < 4; i++) colors[vertexIndex + i].a = alpha;
 
         // Position
         Vector3 startOffset = Vector3.zero;
-        float effectiveDistance = slideInDistance * m_effectiveScale; // È¯°æ ¹èÀ² Àû¿ë
+        float effectiveDistance = slideInDistance * m_effectiveScale; // í™˜ê²½ ë°°ìœ¨ ì ìš©
         switch (slideInDirection)
         {
             case SlideDirection.FromBottom: startOffset = new Vector3(0, -effectiveDistance, 0); break;
@@ -868,31 +868,31 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
             case SlideDirection.FromLeft: startOffset = new Vector3(-effectiveDistance, 0, 0); break;
             case SlideDirection.FromRight: startOffset = new Vector3(effectiveDistance, 0, 0); break;
         }
-        Vector3 finalOffset = Vector3.Lerp(startOffset, Vector3.zero, progress); // ½ÃÀÛ À§Ä¡¿¡¼­ 0À¸·Î ÀÌµ¿
+        Vector3 finalOffset = Vector3.Lerp(startOffset, Vector3.zero, progress); // ì‹œì‘ ìœ„ì¹˜ì—ì„œ 0ìœ¼ë¡œ ì´ë™
         for (int i = 0; i < 4; i++) vertices[vertexIndex + i] += finalOffset;
     }
 
     /// <summary>
-    /// Spin In (È¸ÀüÇÏ¸ç µîÀå) È¿°ú Àû¿ë
+    /// Spin In (íšŒì „í•˜ë©° ë“±ì¥) íš¨ê³¼ ì ìš©
     /// </summary>
     private void ApplySpinIn(Vector3[] vertices, Color32[] colors, int vertexIndex, Vector3 center, int charIndex)
     {
         float charStartTime = charIndex * spinInDelay;
         float elapsedTime = Time.time - (animationStartTime + charStartTime);
         float t = Mathf.Clamp01(elapsedTime / spinInDuration);
-        float progress = EasingFunctions.Apply(spinInEase, t); // ÀÌÂ¡ Àû¿ë
+        float progress = EasingFunctions.Apply(spinInEase, t); // ì´ì§• ì ìš©
 
-        // Alpha (ÆäÀÌµåÀÎµµ µ¿½Ã¿¡ Àû¿ë)
+        // Alpha (í˜ì´ë“œì¸ë„ ë™ì‹œì— ì ìš©)
         byte originalAlpha = originalColors[vertexIndex].a;
         byte alpha = (byte)(progress * originalAlpha);
         for (int i = 0; i < 4; i++) colors[vertexIndex + i].a = alpha;
 
         // Rotation
-        float angle = Mathf.Lerp(360f, 0f, progress); // 360µµ¿¡¼­ 0µµ·Î È¸Àü
+        float angle = Mathf.Lerp(360f, 0f, progress); // 360ë„ì—ì„œ 0ë„ë¡œ íšŒì „
         Quaternion rotation = Quaternion.Euler(0, 0, angle);
         for (int i = 0; i < 4; i++)
         {
-            // ¿øº» À§Ä¡¸¦ ±âÁØÀ¸·Î È¸Àü (ÇöÀç À§Ä¡¸¦ ±âÁØÀ¸·Î ÇÏ¸é ´©ÀûµÇ¾î ÀÌ»óÇØÁü)
+            // ì›ë³¸ ìœ„ì¹˜ë¥¼ ê¸°ì¤€ìœ¼ë¡œ íšŒì „ (í˜„ì¬ ìœ„ì¹˜ë¥¼ ê¸°ì¤€ìœ¼ë¡œ í•˜ë©´ ëˆ„ì ë˜ì–´ ì´ìƒí•´ì§)
             vertices[vertexIndex + i] = rotation * (originalVertices[vertexIndex + i] - center) + center;
         }
     }
@@ -905,11 +905,11 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
     // =================================================================================
 
     /// <summary>
-    /// TextMeshPro°¡ ¸Ş½¬¸¦ ¿ÏÀüÈ÷ »ı¼ºÇÒ ¶§±îÁö ±â´Ù¸° ÈÄ(ÇÑ ÇÁ·¹ÀÓ), ¿øº» ¸Ş½¬ µ¥ÀÌÅÍ¸¦ ÀúÀåÇÕ´Ï´Ù.
+    /// TextMeshProê°€ ë©”ì‰¬ë¥¼ ì™„ì „íˆ ìƒì„±í•  ë•Œê¹Œì§€ ê¸°ë‹¤ë¦° í›„(í•œ í”„ë ˆì„), ì›ë³¸ ë©”ì‰¬ ë°ì´í„°ë¥¼ ì €ì¥í•©ë‹ˆë‹¤.
     /// </summary>
     private IEnumerator ForceUpdateAndStoreMeshData()
     {
-        // ÇÑ ÇÁ·¹ÀÓÀ» ±â´Ù·Á TMP°¡ ¸Ş½¬¸¦ ¿ÏÀüÈ÷ »ı¼ºÇÏµµ·Ï ÇÕ´Ï´Ù.
+        // í•œ í”„ë ˆì„ì„ ê¸°ë‹¤ë ¤ TMPê°€ ë©”ì‰¬ë¥¼ ì™„ì „íˆ ìƒì„±í•˜ë„ë¡ í•©ë‹ˆë‹¤.
         yield return null;
         m_textComponent.ForceMeshUpdate();
 
@@ -917,58 +917,58 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
         if (textInfo.characterCount == 0 || textInfo.meshInfo.Length == 0) yield break;
 
         var meshInfo = textInfo.meshInfo[0];
-        originalVertices = (Vector3[])meshInfo.vertices.Clone(); // ¿øº» Á¤Á¡ º¹»ç
-        originalColors = (Color32[])meshInfo.colors32.Clone(); // ¿øº» »ö»ó º¹»ç
+        originalVertices = (Vector3[])meshInfo.vertices.Clone(); // ì›ë³¸ ì •ì  ë³µì‚¬
+        originalColors = (Color32[])meshInfo.colors32.Clone(); // ì›ë³¸ ìƒ‰ìƒ ë³µì‚¬
     }
 
     /// <summary>
-    /// Å¸ÀÌÇÎ È¿°ú¸¦ ±¸ÇöÇÏ´Â ÄÚ·çÆ¾ÀÔ´Ï´Ù.
+    /// íƒ€ì´í•‘ íš¨ê³¼ë¥¼ êµ¬í˜„í•˜ëŠ” ì½”ë£¨í‹´ì…ë‹ˆë‹¤.
     /// </summary>
     private IEnumerator TypingEffect()
     {
         isAnimating = true;
-        m_textComponent.maxVisibleCharacters = 0; // ¸ğµç ±ÛÀÚ¸¦ ¼û±é´Ï´Ù.
-        yield return new WaitForSeconds(0.1f); // ÅØ½ºÆ®°¡ ¾÷µ¥ÀÌÆ®µÉ ½Ã°£À» Áİ´Ï´Ù.
+        m_textComponent.maxVisibleCharacters = 0; // ëª¨ë“  ê¸€ìë¥¼ ìˆ¨ê¹ë‹ˆë‹¤.
+        yield return new WaitForSeconds(0.1f); // í…ìŠ¤íŠ¸ê°€ ì—…ë°ì´íŠ¸ë  ì‹œê°„ì„ ì¤ë‹ˆë‹¤.
 
         int totalVisibleCharacters = m_textComponent.textInfo.characterCount;
         int counter = 0;
         while (counter <= totalVisibleCharacters)
         {
-            m_textComponent.maxVisibleCharacters = counter; // º¸ÀÌ´Â ±ÛÀÚ ¼ö¸¦ 1¾¿ ´Ã¸³´Ï´Ù.
+            m_textComponent.maxVisibleCharacters = counter; // ë³´ì´ëŠ” ê¸€ì ìˆ˜ë¥¼ 1ì”© ëŠ˜ë¦½ë‹ˆë‹¤.
             counter++;
-            yield return new WaitForSeconds(1f / typingSpeed); // ¼³Á¤µÈ ¼Óµµ¸¸Å­ ´ë±â
+            yield return new WaitForSeconds(1f / typingSpeed); // ì„¤ì •ëœ ì†ë„ë§Œí¼ ëŒ€ê¸°
         }
         isAnimating = false;
-        OnAnimationComplete?.Invoke(); // ¿Ï·á ÀÌº¥Æ®¸¦ È£ÃâÇÕ´Ï´Ù.
+        OnAnimationComplete?.Invoke(); // ì™„ë£Œ ì´ë²¤íŠ¸ë¥¼ í˜¸ì¶œí•©ë‹ˆë‹¤.
     }
 
     /// <summary>
-    /// ¸ğµç 1È¸¼º ¾Ö´Ï¸ŞÀÌ¼ÇÀÌ ¿Ï·áµÇ¾ú´ÂÁö ÁÖ±âÀûÀ¸·Î È®ÀÎÇÏ°í, ¿Ï·á ½Ã Äİ¹éÀ» È£ÃâÇÕ´Ï´Ù.
+    /// ëª¨ë“  1íšŒì„± ì• ë‹ˆë©”ì´ì…˜ì´ ì™„ë£Œë˜ì—ˆëŠ”ì§€ ì£¼ê¸°ì ìœ¼ë¡œ í™•ì¸í•˜ê³ , ì™„ë£Œ ì‹œ ì½œë°±ì„ í˜¸ì¶œí•©ë‹ˆë‹¤.
     /// </summary>
     private IEnumerator CheckForCompletion()
     {
         float maxDuration = 0;
-        // °¡Àå ¿À·¡ °É¸®´Â ¾Ö´Ï¸ŞÀÌ¼ÇÀÇ ÃÑ ½Ã°£À» °è»êÇÕ´Ï´Ù.
+        // ê°€ì¥ ì˜¤ë˜ ê±¸ë¦¬ëŠ” ì• ë‹ˆë©”ì´ì…˜ì˜ ì´ ì‹œê°„ì„ ê³„ì‚°í•©ë‹ˆë‹¤.
         for (int i = 0; i < m_textComponent.textInfo.characterCount; i++)
         {
             if (IsOneShot(defaultAnimationType) || IsCharacterInTaggedSegmentWithOneShot(i))
             {
-                // TODO: °¢ È¿°úº°(Fade, Slide, Spin) Áö¼Ó½Ã°£°ú µô·¹ÀÌ¸¦ Á¤È®È÷ °è»êÇØ¾ß ÇÔ
-                // ¿©±â¼­´Â °¡Àå ±ä fadeInÀ» ±âÁØÀ¸·Î ±Ù»çÇÕ´Ï´Ù.
+                // TODO: ê° íš¨ê³¼ë³„(Fade, Slide, Spin) ì§€ì†ì‹œê°„ê³¼ ë”œë ˆì´ë¥¼ ì •í™•íˆ ê³„ì‚°í•´ì•¼ í•¨
+                // ì—¬ê¸°ì„œëŠ” ê°€ì¥ ê¸´ fadeInì„ ê¸°ì¤€ìœ¼ë¡œ ê·¼ì‚¬í•©ë‹ˆë‹¤.
                 maxDuration = Mathf.Max(maxDuration, i * fadeInDelay + fadeInDuration);
-                // (SlideIn, SpinInÀÇ µô·¹ÀÌ¿Í Áö¼Ó½Ã°£µµ ºñ±³ÇØ¾ß ÇÔ)
+                // (SlideIn, SpinInì˜ ë”œë ˆì´ì™€ ì§€ì†ì‹œê°„ë„ ë¹„êµí•´ì•¼ í•¨)
                 maxDuration = Mathf.Max(maxDuration, i * slideInDelay + slideInDuration);
                 maxDuration = Mathf.Max(maxDuration, i * spinInDelay + spinInDuration);
             }
         }
-        // °è»êµÈ ½Ã°£¸¸Å­ ±â´Ù¸³´Ï´Ù.
+        // ê³„ì‚°ëœ ì‹œê°„ë§Œí¼ ê¸°ë‹¤ë¦½ë‹ˆë‹¤.
         yield return new WaitForSeconds(maxDuration + 0.1f);
 
-        OnAnimationComplete?.Invoke(); // ¿Ï·á ÀÌº¥Æ®¸¦ È£ÃâÇÕ´Ï´Ù.
+        OnAnimationComplete?.Invoke(); // ì™„ë£Œ ì´ë²¤íŠ¸ë¥¼ í˜¸ì¶œí•©ë‹ˆë‹¤.
 
-        // ¹İº¹ ¾Ö´Ï¸ŞÀÌ¼ÇÀÌ ¾ø´Ù¸é ¾Ö´Ï¸ŞÀÌ¼Ç »óÅÂ¸¦ ºñÈ°¼ºÈ­ ÇÕ´Ï´Ù.
-        // (´Ü, 1È¸¼º ¾Ö´Ï¸ŞÀÌ¼Ç°ú ¹İº¹ ¾Ö´Ï¸ŞÀÌ¼ÇÀÌ ¼¯¿©ÀÖÀ¸¸é °è¼Ó isAnimating = true »óÅÂ¿©¾ß ÇÔ)
-        // ÀÌ ·ÎÁ÷Àº ´Ü¼øÈ­¸¦ À§ÇØ »ı·«µÇ¾úÀ¸¸ç, ÇöÀç´Â 1È¸¼º ¾Ö´Ï¸ŞÀÌ¼Ç ¿Ï·á ÈÄ¿¡µµ ¹İº¹ ¾Ö´Ï¸ŞÀÌ¼ÇÀº °è¼ÓµË´Ï´Ù.
+        // ë°˜ë³µ ì• ë‹ˆë©”ì´ì…˜ì´ ì—†ë‹¤ë©´ ì• ë‹ˆë©”ì´ì…˜ ìƒíƒœë¥¼ ë¹„í™œì„±í™” í•©ë‹ˆë‹¤.
+        // (ë‹¨, 1íšŒì„± ì• ë‹ˆë©”ì´ì…˜ê³¼ ë°˜ë³µ ì• ë‹ˆë©”ì´ì…˜ì´ ì„ì—¬ìˆìœ¼ë©´ ê³„ì† isAnimating = true ìƒíƒœì—¬ì•¼ í•¨)
+        // ì´ ë¡œì§ì€ ë‹¨ìˆœí™”ë¥¼ ìœ„í•´ ìƒëµë˜ì—ˆìœ¼ë©°, í˜„ì¬ëŠ” 1íšŒì„± ì• ë‹ˆë©”ì´ì…˜ ì™„ë£Œ í›„ì—ë„ ë°˜ë³µ ì• ë‹ˆë©”ì´ì…˜ì€ ê³„ì†ë©ë‹ˆë‹¤.
     }
 
     #endregion
@@ -978,18 +978,18 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
     // =================================================================================
 
     /// <summary>
-    /// ¾Ö´Ï¸ŞÀÌ¼ÇÀÇ ¼Óµµ °î¼±À» °è»êÇÏ´Â Á¤Àû ÇïÆÛ Å¬·¡½ºÀÔ´Ï´Ù.
-    /// ÃâÃ³: https://easings.net/
+    /// ì• ë‹ˆë©”ì´ì…˜ì˜ ì†ë„ ê³¡ì„ ì„ ê³„ì‚°í•˜ëŠ” ì •ì  í—¬í¼ í´ë˜ìŠ¤ì…ë‹ˆë‹¤.
+    /// ì¶œì²˜: https://easings.net/
     /// </summary>
     private static class EasingFunctions
     {
         /// <summary>
-        /// ÁöÁ¤µÈ ÀÌÂ¡ ÇÔ¼ö¸¦ Àû¿ëÇÏ¿© °ªÀ» ¹İÈ¯ÇÕ´Ï´Ù.
+        /// ì§€ì •ëœ ì´ì§• í•¨ìˆ˜ë¥¼ ì ìš©í•˜ì—¬ ê°’ì„ ë°˜í™˜í•©ë‹ˆë‹¤.
         /// </summary>
-        /// <param name="ease">Àû¿ëÇÒ ÀÌÂ¡ Å¸ÀÔ</param>
-        /// <param name="t">½Ã°£ (0.0 ~ 1.0)</param>
-        /// <param name="anticipation">EaseIn/OutBack¿¡¼­ »ç¿ëµÇ´Â '´ç±â´Â' °­µµ</param>
-        /// <returns>º¯È¯µÈ °ª</returns>
+        /// <param name="ease">ì ìš©í•  ì´ì§• íƒ€ì…</param>
+        /// <param name="t">ì‹œê°„ (0.0 ~ 1.0)</param>
+        /// <param name="anticipation">EaseIn/OutBackì—ì„œ ì‚¬ìš©ë˜ëŠ” 'ë‹¹ê¸°ëŠ”' ê°•ë„</param>
+        /// <returns>ë³€í™˜ëœ ê°’</returns>
         public static float Apply(Ease ease, float t, float anticipation = 1.70158f)
         {
             switch (ease)
@@ -1063,8 +1063,8 @@ public class ProTextAnimator : MonoBehaviour, IPointerEnterHandler, IPointerExit
 
 #if UNITY_EDITOR
 /// <summary>
-/// ProTextAnimator ÄÄÆ÷³ÍÆ®¸¦ À§ÇÑ Ä¿½ºÅÒ ¿¡µğÅÍ ½ºÅ©¸³Æ®ÀÔ´Ï´Ù.
-/// ÀÎ½ºÆåÅÍ Ã¢¿¡¼­ È¿°úº° ¼³Á¤À» Á¢°í Æî ¼ö ÀÖ´Â UI(Foldout)¸¦ Á¦°øÇÏ¿© °¡µ¶¼ºÀ» ³ôÀÔ´Ï´Ù.
+/// ProTextAnimator ì»´í¬ë„ŒíŠ¸ë¥¼ ìœ„í•œ ì»¤ìŠ¤í…€ ì—ë””í„° ìŠ¤í¬ë¦½íŠ¸ì…ë‹ˆë‹¤.
+/// ì¸ìŠ¤í™í„° ì°½ì—ì„œ íš¨ê³¼ë³„ ì„¤ì •ì„ ì ‘ê³  í¼ ìˆ˜ ìˆëŠ” UI(Foldout)ë¥¼ ì œê³µí•˜ì—¬ ê°€ë…ì„±ì„ ë†’ì…ë‹ˆë‹¤.
 /// </summary>
 [CustomEditor(typeof(ProTextAnimator))]
 public class ProTextAnimatorEditor : Editor
@@ -1074,9 +1074,9 @@ public class ProTextAnimatorEditor : Editor
     // =================================================================================
 
     /// <summary>
-    /// °¢ È¿°ú ¼³Á¤ UIÀÇ Á¢Èû/ÆîÄ§ »óÅÂ¸¦ ÀúÀåÇÏ´Â µñ¼Å³Ê¸®ÀÔ´Ï´Ù.
-    /// Key: FoldoutÀÇ °íÀ¯ ÀÌ¸§ (e.g., "Wave")
-    /// Value: ÆîÃÄÁ® ÀÖÀ¸¸é true
+    /// ê° íš¨ê³¼ ì„¤ì • UIì˜ ì ‘í˜/í¼ì¹¨ ìƒíƒœë¥¼ ì €ì¥í•˜ëŠ” ë”•ì…”ë„ˆë¦¬ì…ë‹ˆë‹¤.
+    /// Key: Foldoutì˜ ê³ ìœ  ì´ë¦„ (e.g., "Wave")
+    /// Value: í¼ì³ì ¸ ìˆìœ¼ë©´ true
     /// </summary>
     private Dictionary<string, bool> foldoutStates = new Dictionary<string, bool>();
 
@@ -1087,14 +1087,14 @@ public class ProTextAnimatorEditor : Editor
     // =================================================================================
 
     /// <summary>
-    /// ÀÎ½ºÆåÅÍ GUI¸¦ ±×¸³´Ï´Ù. (Unity Editor°¡ È£Ãâ)
+    /// ì¸ìŠ¤í™í„° GUIë¥¼ ê·¸ë¦½ë‹ˆë‹¤. (Unity Editorê°€ í˜¸ì¶œ)
     /// </summary>
     public override void OnInspectorGUI()
     {
-        serializedObject.Update(); // ¼öÁ¤µÈ ÇÁ·ÎÆÛÆ¼¸¦ °¡Á®¿É´Ï´Ù.
-        ProTextAnimator animator = (ProTextAnimator)target; // ´ë»ó ÄÄÆ÷³ÍÆ®¸¦ °¡Á®¿É´Ï´Ù.
+        serializedObject.Update(); // ìˆ˜ì •ëœ í”„ë¡œí¼í‹°ë¥¼ ê°€ì ¸ì˜µë‹ˆë‹¤.
+        ProTextAnimator animator = (ProTextAnimator)target; // ëŒ€ìƒ ì»´í¬ë„ŒíŠ¸ë¥¼ ê°€ì ¸ì˜µë‹ˆë‹¤.
 
-        EditorGUILayout.LabelField("±âº» ¼³Á¤", EditorStyles.boldLabel);
+        EditorGUILayout.LabelField("ê¸°ë³¸ ì„¤ì •", EditorStyles.boldLabel);
         EditorGUILayout.PropertyField(serializedObject.FindProperty("defaultAnimationType"));
         EditorGUILayout.PropertyField(serializedObject.FindProperty("playOnAwake"));
         EditorGUILayout.PropertyField(serializedObject.FindProperty("OnAnimationStart"));
@@ -1102,94 +1102,94 @@ public class ProTextAnimatorEditor : Editor
 
         EditorGUILayout.Space(10);
 
-        EditorGUILayout.LabelField("¿¡µğÅÍ Å×½ºÆ®", EditorStyles.boldLabel);
+        EditorGUILayout.LabelField("ì—ë””í„° í…ŒìŠ¤íŠ¸", EditorStyles.boldLabel);
         EditorGUILayout.PropertyField(serializedObject.FindProperty("taggedTextForEditor"), new GUIContent("Tagged Text"));
         if (GUILayout.Button("Apply Text from Editor Field"))
         {
-            if (Application.isPlaying) // ÇÃ·¹ÀÌ ¸ğµå¿¡¼­¸¸ ÀÛµ¿
+            if (Application.isPlaying) // í”Œë ˆì´ ëª¨ë“œì—ì„œë§Œ ì‘ë™
             {
                 animator.SetText(animator.taggedTextForEditor);
             }
             else
             {
-                Debug.LogWarning("[ProTextAnimator] ¿¡µğÅÍ Å×½ºÆ®´Â ÇÃ·¹ÀÌ ¸ğµå¿¡¼­¸¸ °¡´ÉÇÕ´Ï´Ù.");
+                Debug.LogWarning("[ProTextAnimator] ì—ë””í„° í…ŒìŠ¤íŠ¸ëŠ” í”Œë ˆì´ ëª¨ë“œì—ì„œë§Œ ê°€ëŠ¥í•©ë‹ˆë‹¤.");
             }
         }
 
         EditorGUILayout.Space(20);
-        EditorGUILayout.LabelField("È¿°úº° »ó¼¼ ¼³Á¤", EditorStyles.boldLabel);
+        EditorGUILayout.LabelField("íš¨ê³¼ë³„ ìƒì„¸ ì„¤ì •", EditorStyles.boldLabel);
 
-        // ¸ğµç È¿°ú¿¡ ´ëÇÑ ¼³Á¤ UI¸¦ Æúµå¾Æ¿ôÀ¸·Î Ç¥½ÃÇÕ´Ï´Ù.
-        DrawFoldout("Wave", "Wave È¿°ú ¼³Á¤", () => {
-            DrawProperty("waveSpeed", "¼Óµµ");
-            DrawProperty("waveAmplitude", "³ô³·ÀÌ");
-            DrawProperty("waveFrequency", "ºóµµ");
+        // ëª¨ë“  íš¨ê³¼ì— ëŒ€í•œ ì„¤ì • UIë¥¼ í´ë“œì•„ì›ƒìœ¼ë¡œ í‘œì‹œí•©ë‹ˆë‹¤.
+        DrawFoldout("Wave", "Wave íš¨ê³¼ ì„¤ì •", () => {
+            DrawProperty("waveSpeed", "ì†ë„");
+            DrawProperty("waveAmplitude", "ë†’ë‚®ì´");
+            DrawProperty("waveFrequency", "ë¹ˆë„");
         });
-        DrawFoldout("Jitter", "Jitter È¿°ú ¼³Á¤", () => {
-            DrawProperty("jitterIntensity", "°­µµ");
-            DrawProperty("jitterPerFrame", "ÇÁ·¹ÀÓ¸¶´Ù º¯°æ");
+        DrawFoldout("Jitter", "Jitter íš¨ê³¼ ì„¤ì •", () => {
+            DrawProperty("jitterIntensity", "ê°•ë„");
+            DrawProperty("jitterPerFrame", "í”„ë ˆì„ë§ˆë‹¤ ë³€ê²½");
         });
-        DrawFoldout("Pulse", "Pulse È¿°ú ¼³Á¤", () => {
-            DrawProperty("pulseSpeed", "¼Óµµ");
-            DrawProperty("pulseMagnitude", "Å©±â");
+        DrawFoldout("Pulse", "Pulse íš¨ê³¼ ì„¤ì •", () => {
+            DrawProperty("pulseSpeed", "ì†ë„");
+            DrawProperty("pulseMagnitude", "í¬ê¸°");
         });
-        DrawFoldout("Rainbow", "Rainbow È¿°ú ¼³Á¤", () => {
-            DrawProperty("rainbowSpeed", "»ö»ó º¯°æ ¼Óµµ");
+        DrawFoldout("Rainbow", "Rainbow íš¨ê³¼ ì„¤ì •", () => {
+            DrawProperty("rainbowSpeed", "ìƒ‰ìƒ ë³€ê²½ ì†ë„");
         });
-        DrawFoldout("Bounce", "Bounce È¿°ú ¼³Á¤", () => {
-            DrawProperty("bounceSpeed", "¼Óµµ");
-            DrawProperty("bounceAmplitude", "³ôÀÌ");
+        DrawFoldout("Bounce", "Bounce íš¨ê³¼ ì„¤ì •", () => {
+            DrawProperty("bounceSpeed", "ì†ë„");
+            DrawProperty("bounceAmplitude", "ë†’ì´");
         });
-        DrawFoldout("Wobble", "Wobble È¿°ú ¼³Á¤", () => {
-            DrawProperty("wobbleSpeed", "¼Óµµ");
-            DrawProperty("wobbleAngle", "ÃÖ´ë °¢µµ");
+        DrawFoldout("Wobble", "Wobble íš¨ê³¼ ì„¤ì •", () => {
+            DrawProperty("wobbleSpeed", "ì†ë„");
+            DrawProperty("wobbleAngle", "ìµœëŒ€ ê°ë„");
         });
-        DrawFoldout("Glitch", "Glitch È¿°ú ¼³Á¤", () => {
-            DrawProperty("glitchIntensity", "°­µµ");
-            DrawProperty("glitchFrequency", "ºóµµ (0~1)");
+        DrawFoldout("Glitch", "Glitch íš¨ê³¼ ì„¤ì •", () => {
+            DrawProperty("glitchIntensity", "ê°•ë„");
+            DrawProperty("glitchFrequency", "ë¹ˆë„ (0~1)");
         });
-        DrawFoldout("GradientSweep", "Gradient Sweep È¿°ú ¼³Á¤", () => {
-            DrawProperty("gradientColorA", "»ö»ó A");
-            DrawProperty("gradientColorB", "»ö»ó B");
-            DrawProperty("gradientSpeed", "¼Óµµ");
-            DrawProperty("gradientWidth", "±×¶óµ¥ÀÌ¼Ç Æø");
+        DrawFoldout("GradientSweep", "Gradient Sweep íš¨ê³¼ ì„¤ì •", () => {
+            DrawProperty("gradientColorA", "ìƒ‰ìƒ A");
+            DrawProperty("gradientColorB", "ìƒ‰ìƒ B");
+            DrawProperty("gradientSpeed", "ì†ë„");
+            DrawProperty("gradientWidth", "ê·¸ë¼ë°ì´ì…˜ í­");
         });
-        DrawFoldout("Skew", "Skew È¿°ú ¼³Á¤", () => {
-            DrawProperty("skewSpeed", "¼Óµµ");
-            DrawProperty("skewIntensity", "°­µµ");
+        DrawFoldout("Skew", "Skew íš¨ê³¼ ì„¤ì •", () => {
+            DrawProperty("skewSpeed", "ì†ë„");
+            DrawProperty("skewIntensity", "ê°•ë„");
         });
-        DrawFoldout("FadeIn", "Fade In È¿°ú ¼³Á¤", () => {
-            DrawProperty("fadeInEase", "ÀÌÂ¡(Easing)");
-            DrawProperty("fadeInDuration", "³ªÅ¸³ª´Â ½Ã°£");
-            DrawProperty("fadeInDelay", "±ÛÀÚ °£ µô·¹ÀÌ");
+        DrawFoldout("FadeIn", "Fade In íš¨ê³¼ ì„¤ì •", () => {
+            DrawProperty("fadeInEase", "ì´ì§•(Easing)");
+            DrawProperty("fadeInDuration", "ë‚˜íƒ€ë‚˜ëŠ” ì‹œê°„");
+            DrawProperty("fadeInDelay", "ê¸€ì ê°„ ë”œë ˆì´");
         });
-        DrawFoldout("SlideIn", "Slide In È¿°ú ¼³Á¤", () => {
-            DrawProperty("slideInEase", "ÀÌÂ¡(Easing)");
-            DrawProperty("slideInDirection", "¹æÇâ");
-            DrawProperty("slideInDistance", "°Å¸®");
-            DrawProperty("slideInDuration", "½½¶óÀÌµå ½Ã°£");
-            DrawProperty("slideInDelay", "±ÛÀÚ °£ µô·¹ÀÌ");
-            DrawProperty("slideInAnticipation", "¾ØÆ¼½ÃÆäÀÌ¼Ç °­µµ");
+        DrawFoldout("SlideIn", "Slide In íš¨ê³¼ ì„¤ì •", () => {
+            DrawProperty("slideInEase", "ì´ì§•(Easing)");
+            DrawProperty("slideInDirection", "ë°©í–¥");
+            DrawProperty("slideInDistance", "ê±°ë¦¬");
+            DrawProperty("slideInDuration", "ìŠ¬ë¼ì´ë“œ ì‹œê°„");
+            DrawProperty("slideInDelay", "ê¸€ì ê°„ ë”œë ˆì´");
+            DrawProperty("slideInAnticipation", "ì•¤í‹°ì‹œí˜ì´ì…˜ ê°•ë„");
         });
-        DrawFoldout("SpinIn", "Spin In È¿°ú ¼³Á¤", () => {
-            DrawProperty("spinInEase", "ÀÌÂ¡(Easing)");
-            DrawProperty("spinInDuration", "È¸Àü ½Ã°£");
-            DrawProperty("spinInDelay", "±ÛÀÚ °£ µô·¹ÀÌ");
+        DrawFoldout("SpinIn", "Spin In íš¨ê³¼ ì„¤ì •", () => {
+            DrawProperty("spinInEase", "ì´ì§•(Easing)");
+            DrawProperty("spinInDuration", "íšŒì „ ì‹œê°„");
+            DrawProperty("spinInDelay", "ê¸€ì ê°„ ë”œë ˆì´");
         });
-        DrawFoldout("Typing", "Typing È¿°ú ¼³Á¤", () => {
-            DrawProperty("typingSpeed", "Å¸ÀÌÇÎ ¼Óµµ (±ÛÀÚ/ÃÊ)");
+        DrawFoldout("Typing", "Typing íš¨ê³¼ ì„¤ì •", () => {
+            DrawProperty("typingSpeed", "íƒ€ì´í•‘ ì†ë„ (ê¸€ì/ì´ˆ)");
         });
-        DrawFoldout("Hover", "Hover È¿°ú ¼³Á¤", () => {
-            DrawProperty("enableHoverEffect", "È°¼ºÈ­");
-            DrawProperty("hoverAnimationType", "È£¹ö ¾Ö´Ï¸ŞÀÌ¼Ç");
-            DrawProperty("hoverMagnitude", "È£¹ö È¿°ú °­µµ");
+        DrawFoldout("Hover", "Hover íš¨ê³¼ ì„¤ì •", () => {
+            DrawProperty("enableHoverEffect", "í™œì„±í™”");
+            DrawProperty("hoverAnimationType", "í˜¸ë²„ ì• ë‹ˆë©”ì´ì…˜");
+            DrawProperty("hoverMagnitude", "í˜¸ë²„ íš¨ê³¼ ê°•ë„");
         });
         DrawFoldout("ScaleCorrection", "Scale Correction", () => {
-            DrawProperty("worldSpaceScaleFactor", "¿ùµå ½ºÆäÀÌ½º ¹èÀ²");
+            DrawProperty("worldSpaceScaleFactor", "ì›”ë“œ ìŠ¤í˜ì´ìŠ¤ ë°°ìœ¨");
         });
 
 
-        serializedObject.ApplyModifiedProperties(); // º¯°æµÈ »çÇ×À» Àû¿ëÇÕ´Ï´Ù.
+        serializedObject.ApplyModifiedProperties(); // ë³€ê²½ëœ ì‚¬í•­ì„ ì ìš©í•©ë‹ˆë‹¤.
     }
 
     #endregion
@@ -1199,35 +1199,35 @@ public class ProTextAnimatorEditor : Editor
     // =================================================================================
 
     /// <summary>
-    /// ÀÎ½ºÆåÅÍ¿¡ SerializedProperty ÇÊµå¸¦ ±×¸®´Â ÇïÆÛ ÇÔ¼öÀÔ´Ï´Ù.
+    /// ì¸ìŠ¤í™í„°ì— SerializedProperty í•„ë“œë¥¼ ê·¸ë¦¬ëŠ” í—¬í¼ í•¨ìˆ˜ì…ë‹ˆë‹¤.
     /// </summary>
-    /// <param name="propertyName">ÇÁ·ÎÆÛÆ¼ ÀÌ¸§ÀÔ´Ï´Ù.</param>
-    /// <param name="label">ÀÎ½ºÆåÅÍ¿¡ Ç¥½ÃµÉ ¶óº§ÀÔ´Ï´Ù.</param>
+    /// <param name="propertyName">í”„ë¡œí¼í‹° ì´ë¦„ì…ë‹ˆë‹¤.</param>
+    /// <param name="label">ì¸ìŠ¤í™í„°ì— í‘œì‹œë  ë¼ë²¨ì…ë‹ˆë‹¤.</param>
     private void DrawProperty(string propertyName, string label)
     {
         EditorGUILayout.PropertyField(serializedObject.FindProperty(propertyName), new GUIContent(label));
     }
 
     /// <summary>
-    /// ÀÎ½ºÆåÅÍ¿¡ Foldout(Á¢°í ÆîÄ¡´Â) UI ±×·ìÀ» ±×¸®´Â ÇïÆÛ ÇÔ¼öÀÔ´Ï´Ù.
+    /// ì¸ìŠ¤í™í„°ì— Foldout(ì ‘ê³  í¼ì¹˜ëŠ”) UI ê·¸ë£¹ì„ ê·¸ë¦¬ëŠ” í—¬í¼ í•¨ìˆ˜ì…ë‹ˆë‹¤.
     /// </summary>
-    /// <param name="key">Foldout »óÅÂ¸¦ ½Äº°ÇÏ±â À§ÇÑ °íÀ¯ Å°ÀÔ´Ï´Ù.</param>
-    /// <param name="title">FoldoutÀÇ Á¦¸ñÀÔ´Ï´Ù.</param>
-    /// <param name="content">FoldoutÀÌ ÆîÃÄÁ³À» ¶§ ±×¸± UI ÄÜÅÙÃ÷(Action)ÀÔ´Ï´Ù.</param>
+    /// <param name="key">Foldout ìƒíƒœë¥¼ ì‹ë³„í•˜ê¸° ìœ„í•œ ê³ ìœ  í‚¤ì…ë‹ˆë‹¤.</param>
+    /// <param name="title">Foldoutì˜ ì œëª©ì…ë‹ˆë‹¤.</param>
+    /// <param name="content">Foldoutì´ í¼ì³ì¡Œì„ ë•Œ ê·¸ë¦´ UI ì½˜í…ì¸ (Action)ì…ë‹ˆë‹¤.</param>
     private void DrawFoldout(string key, string title, System.Action content)
     {
         if (!foldoutStates.ContainsKey(key))
         {
-            foldoutStates[key] = false; // ±âº»°ªÀº Á¢Èù »óÅÂ
+            foldoutStates[key] = false; // ê¸°ë³¸ê°’ì€ ì ‘íŒ ìƒíƒœ
         }
 
-        // Foldout Çì´õ¸¦ ±×¸®°í, ÆîÄ§/Á¢Èû »óÅÂ¸¦ ¾÷µ¥ÀÌÆ®ÇÕ´Ï´Ù.
+        // Foldout í—¤ë”ë¥¼ ê·¸ë¦¬ê³ , í¼ì¹¨/ì ‘í˜ ìƒíƒœë¥¼ ì—…ë°ì´íŠ¸í•©ë‹ˆë‹¤.
         foldoutStates[key] = EditorGUILayout.Foldout(foldoutStates[key], title, true, EditorStyles.foldoutHeader);
-        if (foldoutStates[key]) // ÆîÃÄÁ® ÀÖ´Ù¸é
+        if (foldoutStates[key]) // í¼ì³ì ¸ ìˆë‹¤ë©´
         {
-            EditorGUI.indentLevel++; // µé¿©¾²±â
-            content(); // ³»¿ë ±×¸®±â
-            EditorGUI.indentLevel--; // µé¿©¾²±â º¹±¸
+            EditorGUI.indentLevel++; // ë“¤ì—¬ì“°ê¸°
+            content(); // ë‚´ìš© ê·¸ë¦¬ê¸°
+            EditorGUI.indentLevel--; // ë“¤ì—¬ì“°ê¸° ë³µêµ¬
         }
     }
 
