@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab8edf16843e03d48a501440c6f1da1a, type: 3}
+  m_Name: Sentence_03
+  m_EditorClassIdentifier: 
+  segments:
+  - isDropBox: 0
+    text: "\u6D17\u8ECA"
+    furigana: "\u305B\u3093\u3057\u3083"
+    translation: "\uC138\uCC28"
+  - isDropBox: 1
+    text: "\u3082"
+    furigana: 
+    translation: "~\uB3C4"
+  - isDropBox: 0
+    text: "\u3067\u304D\u307E\u3059\u304B\uFF1F"
+    furigana: 
+    translation: "\uAC00\uB2A5\uD569\uB2C8\uAE4C?"

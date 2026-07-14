@@ -1,0 +1,24 @@
+ID,Facility,Situation,Order,Speaker,Text,SpriteName
+Gas_Outro_01,GasStation,Outro_Normal,1,주유소 직원,"가득 채워드렸습니다!\n세차 쿠폰도 한 장 드릴게요.",npc_gas_clerk_smile
+Gas_Outro_01,GasStation,Outro_Normal,2,플레이어,"감사합니다. 이제 마음 놓고 달릴 수 있겠네요.",player_happy
+
+Gas_Outro_02,GasStation,Outro_Normal,1,플레이어,"휴, 이제야 든든하네.\n다시 출발해볼까?",player_confident
+Gas_Outro_02,GasStation,Outro_Normal,2,주유소 직원,"안녕히 가세요! 졸음 운전 조심하시고요!",npc_gas_clerk_wave
+
+Conv_Outro_01,ConvenienceStore,Outro_Normal,1,알바생,"맛있게 드세요~ 쓰레기는 저쪽에 버려주시면 됩니다.",npc_store_parttimer
+Conv_Outro_01,ConvenienceStore,Outro_Normal,2,플레이어,"잘 먹었습니다. 에너지가 좀 도네!",player_happy
+
+Conv_Outro_02,ConvenienceStore,Outro_Normal,1,플레이어,"역시 배고플 땐 편의점이 최고라니까.\n간식도 좀 챙겼으니 출발!",player_eating
+Conv_Outro_02,ConvenienceStore,Outro_Normal,2,알바생,"또 오세요~",npc_store_wave
+
+Rest_Outro_01,Restaurant,Outro_Normal,1,요리사,"입맛에 맞으셨나요? 저희 가게 특제 소스였습니다.",npc_chef_proud
+Rest_Outro_01,Restaurant,Outro_Normal,2,플레이어,"정말 맛있었어요. 배가 터질 것 같네요.",player_full
+
+Rest_Outro_02,Restaurant,Outro_Normal,1,플레이어,"아~ 잘 먹었다. 식곤증이 몰려올 것 같은데?",player_sleepy
+Rest_Outro_02,Restaurant,Outro_Normal,2,요리사,"커피는 서비스입니다! 조심히 가세요.",npc_chef_smile
+
+Bank_Outro_01,Bank,Outro_Normal,1,은행원,"출금 처리 되었습니다. 명세표 필요하신가요?",npc_banker_polite
+Bank_Outro_01,Bank,Outro_Normal,2,플레이어,"아뇨, 괜찮습니다. 이제 좀 든든하네요.",player_relieved
+
+Bank_Outro_02,Bank,Outro_Normal,1,플레이어,"휴, 급한 불은 껐다.\n이제 다시 돈을 모아야지.",player_sigh
+Bank_Outro_02,Bank,Outro_Normal,2,은행원,"부자 되세요 고객님~",npc_banker_smile

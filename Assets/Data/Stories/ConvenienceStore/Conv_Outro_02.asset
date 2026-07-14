@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d500885a720a165439cbcfcae6eaa042, type: 3}
+  m_Name: Conv_Outro_02
+  m_EditorClassIdentifier: 
+  storyID: Conv_Outro_02
+  facilityType: 0
+  situation: Outro_Normal
+  dialogues:
+  - speakerName: "\uD50C\uB808\uC774\uC5B4"
+    sentence: "\uC5ED\uC2DC \uBC30\uACE0\uD50C \uB550 \uD3B8\uC758\uC810\uC774 \uCD5C\uACE0\uB77C\uB2C8\uAE4C.\n\uAC04\uC2DD\uB3C4
+      \uC880 \uCC59\uACBC\uC73C\uB2C8 \uCD9C\uBC1C!"
+    speakerSprite: {fileID: 0}
+  - speakerName: "\uC54C\uBC14\uC0DD"
+    sentence: "\uB610 \uC624\uC138\uC694~"
+    speakerSprite: {fileID: 0}

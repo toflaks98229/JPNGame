@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d1f1fc4d891aa60459905725699462c0, type: 3}
+  m_Name: Bank_Dialogue_01
+  m_EditorClassIdentifier: 
+  dialogueID: Bank_Dialogue_01
+  sentences:
+  - {fileID: 11400000, guid: 1643984b71d30494d94f3452c8613ce9, type: 2}
+  - {fileID: 11400000, guid: 0cf12f427951d854aa22bbc631051548, type: 2}
+  - {fileID: 11400000, guid: 1b1c5d1e24cf7e44a83202f63a6f4dbf, type: 2}
+  perfectBonusMultiplier: 1.5

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d500885a720a165439cbcfcae6eaa042, type: 3}
+  m_Name: Conv_Intro_Hungry_01
+  m_EditorClassIdentifier: 
+  storyID: Conv_Intro_Hungry_01
+  facilityType: 0
+  situation: Intro_Hungry
+  dialogues:
+  - speakerName: "\uD50C\uB808\uC774\uC5B4"
+    sentence: "\uBC30\uC5D0\uC11C \uCC9C\uB465 \uC18C\uB9AC\uAC00 \uB098\uB124...\n\uBB50\uB77C\uB3C4
+      \uC880 \uBA39\uC5B4\uC57C\uACA0\uC5B4."
+    speakerSprite: {fileID: 0}
+  - speakerName: "\uD50C\uB808\uC774\uC5B4"
+    sentence: "\uC544, \uC800\uAE30 \uD3B8\uC758\uC810\uC774 \uC788\uB2E4. \uC0BC\uAC01\uAE40\uBC25\uC774\uB77C\uB3C4
+      \uC0AC\uC790."
+    speakerSprite: {fileID: 0}

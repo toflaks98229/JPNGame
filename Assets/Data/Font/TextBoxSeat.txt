@@ -1,0 +1,85 @@
+Unity TextMeshPro용 일본어 기본 문자 세트
+
+이 파일은 UTF-8로 저장해야 합니다.
+
+1. 히라가나 (Hiragana) - (탁음, 반탁음, 요음 포함)
+
+あいうえおかがきくけこござしすせそぞたちつてとだぢづでどなにぬねのはひふへほばぱまみむめもやゆよゃゅょらりるれろわをんっぁぃぅぇぉ
+
+2. 가타카나 (Katakana) - (탁음, 반탁음, 요음, 장음 부호 포함)
+
+アイウエオカガキクケコゴサシスセソゾタチツテトダヂヅデドナニヌネノハヒフヘホバパマミムメモヤユヨャュョラリルレロワヲンーッァィゥェォヴ
+
+3. 영문/숫자 (Alphanumeric) - (반각/전각)
+
+0123456789 ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz
+０１２３４５６7８９ ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺ ａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ
+
+4. 기본 기호 (ASCII Symbols) - (반각)
+
+!"#$%&'()*+,-./:;<=>?@[]^_`{|}~
+
+5. 일본어 특수문자 및 전각 기호
+
+、。・「」『』（）？！％＆＊＋－／：；＜＝＞￥＠～＿
+！＂＃＄％＆＇（）＊＋，－．／：；＜＝＞？＠［＼］＾＿｀｛｜｝～ - 
+
+6. 기본 한자 (Kanji) - (사용자 코드 및 필수 한자)
+
+私学生
+
+[cite: Script/Puzzle/PuzzleManager.cs] (PuzzleManager의 테스트 데이터 "私", "学生です。")
+
+会 社 校 先 話 聞 読 書 言 語 今 週 間 名 国 男 女 子 父 母 友 道 車 電 気 出 入 店 駅 花 本 買 物 語 英
+毎 朝 昼 晩 休 仕 事 銀 旅 館 宿 題 試 験 室 家 族 自 分 屋 図 書 館 映 画 公 園 病 院 薬 勉 強 帰 立
+待 歩 住 持 教 習 働 遊 泳 終 始 知 覚 寝 起 作 使 売 切 送 速 遅 重 軽 明 暗 広 狭 近 遠 強 弱 好 嫌
+同 異 多 少 長 短 白 黒 赤 青 黄 色 元 天 雨 雪 風 空 山 川 海 地 池 田 林 森 場 所 市 町 村 東 西 南 北
+京 都 道 府 県 区 手 足 目 耳 口 鼻 頭 顔 声 体 心 力 音 味 授 業 質 問 答 意 見 理 由 問 題 試 合 運
+動 料 理 野 菜 肉 魚 鳥 犬 猫 動 物 春 夏 秋 冬 夜 夕 方 曜 番 号 誰 ど こ 百 千 万 鉄 飛 機 船 転 雑
+誌 辞 研 究 医 者 員 親 兄 弟 姉 妹 夫 妻 供
+(여기에 게임에 필요한 한자를 계속 추가하세요...)
+
+DialogueID,FacilityType,SentenceIndex,SegmentIndex,Text,IsSlot,Furigana,Translation
+Gas_Dialogue_01,GasStation,1,1,"レギュラー",FALSE,"","레귤러(보통 휘발유)"
+Gas_Dialogue_01,GasStation,1,2,"を",TRUE,"","~을/를"
+Gas_Dialogue_01,GasStation,1,3,"満タン",FALSE,"まんタン","가득"
+Gas_Dialogue_01,GasStation,1,4,"に",TRUE,"","~으로"
+Gas_Dialogue_01,GasStation,1,5,"します。",FALSE,"","합니다."
+Gas_Dialogue_01,GasStation,2,1,"ハイオク",FALSE,"","고급 휘발유"
+Gas_Dialogue_01,GasStation,2,2,"で",TRUE,"","~로"
+Gas_Dialogue_01,GasStation,2,3,"お願いします。",FALSE,"おねがい","부탁합니다."
+Gas_Dialogue_01,GasStation,3,1,"洗車",FALSE,"せんしゃ","세차"
+Gas_Dialogue_01,GasStation,3,2,"も",TRUE,"","~도"
+Gas_Dialogue_01,GasStation,3,3,"できますか？",FALSE,"","가능합니까?"
+Store_Dialogue_01,ConvenienceStore,1,1,"おにぎり",FALSE,"","주먹밥"
+Store_Dialogue_01,ConvenienceStore,1,2,"と",TRUE,"","~와/과"
+Store_Dialogue_01,ConvenienceStore,1,3,"お茶",FALSE,"おちゃ","차"
+Store_Dialogue_01,ConvenienceStore,1,4,"を",TRUE,"","~을/를"
+Store_Dialogue_01,ConvenienceStore,1,5,"ください。",FALSE,"","주세요."
+Store_Dialogue_01,ConvenienceStore,2,1,"温かい",FALSE,"あたたかい","따뜻한"
+Store_Dialogue_01,ConvenienceStore,2,2,"コーヒー",FALSE,"","커피"
+Store_Dialogue_01,ConvenienceStore,2,3,"は",TRUE,"","~은/는"
+Store_Dialogue_01,ConvenienceStore,2,4,"どこですか？",FALSE,"","어디입니까?"
+Rest_Dialogue_01,Restaurant,1,1,"本日",FALSE,"ほんじつ","오늘"
+Rest_Dialogue_01,Restaurant,1,2,"の",TRUE,"","~의"
+Rest_Dialogue_01,Restaurant,1,3,"ランチ",FALSE,"","점심"
+Rest_Dialogue_01,Restaurant,1,4,"は",TRUE,"","~은/는"
+Rest_Dialogue_01,Restaurant,1,5,"何ですか？",FALSE,"なん","무엇입니까?"
+Rest_Dialogue_01,Restaurant,2,1,"二人",FALSE,"ふたり","두 사람"
+Rest_Dialogue_01,Restaurant,2,2,"ですが、",FALSE,"","입니다만,"
+Rest_Dialogue_01,Restaurant,2,3,"席",FALSE,"せき","자리"
+Rest_Dialogue_01,Restaurant,2,4,"は",TRUE,"","~은/는"
+Rest_Dialogue_01,Restaurant,2,5,"ありますか？",FALSE,"","있습니까?"
+Bank_Dialogue_01,Bank,1,1,"口座",FALSE,"こうざ","계좌"
+Bank_Dialogue_01,Bank,1,2,"に",TRUE,"","~에"
+Bank_Dialogue_01,Bank,1,3,"お金",FALSE,"おかね","돈"
+Bank_Dialogue_01,Bank,1,4,"が",TRUE,"","~이/가"
+Bank_Dialogue_01,Bank,1,5,"ありません。",FALSE,"","없습니다."
+Bank_Dialogue_01,Bank,2,1,"お金",FALSE,"おかね","돈"
+Bank_Dialogue_01,Bank,2,2,"を",TRUE,"","~을/를"
+Bank_Dialogue_01,Bank,2,3,"下ろしたい",FALSE,"おろしたい","인출하고 싶어요"
+Bank_Dialogue_01,Bank,2,4,"です。",FALSE,"","입니다."
+Bank_Dialogue_01,Bank,3,1,"ここで",FALSE,"","여기서"
+Bank_Dialogue_01,Bank,3,2,"両替",FALSE,"りょうがえ","환전"
+Bank_Dialogue_01,Bank,3,3,"が",TRUE,"","~이/가"
+Bank_Dialogue_01,Bank,3,4,"できますか？",FALSE,"","가능합니까?"

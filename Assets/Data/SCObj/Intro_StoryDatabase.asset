@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f3ab18ddb47b004989c197602ec9d32, type: 3}
+  m_Name: Intro_StoryDatabase
+  m_EditorClassIdentifier: 
+  storySets:
+  - facilityType: 2
+    stories:
+    - {fileID: 11400000, guid: 234119a1d507b8244b17dd54adbae740, type: 2}
+    - {fileID: 11400000, guid: 8a70ca7d82aa05041a22b9c6fae3dac9, type: 2}
+  - facilityType: 0
+    stories:
+    - {fileID: 11400000, guid: c7de9772ba3efe241aca297cf36d2cbf, type: 2}
+    - {fileID: 11400000, guid: 51c9fb8f99cc7624b8228c3390f27827, type: 2}
+    - {fileID: 11400000, guid: cafe05659b6facd41b5cd6d0a5723551, type: 2}
+    - {fileID: 11400000, guid: 1561f61b609970d479c5dcb8b4b1067c, type: 2}
+  - facilityType: 1
+    stories:
+    - {fileID: 11400000, guid: 244d192fec04e304795c4b8047e8bcac, type: 2}
+    - {fileID: 11400000, guid: cdf6c7c4c9f4ef841b61bc0e8d6c0de9, type: 2}
+  - facilityType: 3
+    stories:
+    - {fileID: 11400000, guid: aa53628dd54b98d4c96e88f08a024b9e, type: 2}
+    - {fileID: 11400000, guid: c44dc0bb79ca95c478c269865e1ecff0, type: 2}

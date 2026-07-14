@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 78d33cdd6f01bc74c9bf5da637d07610, type: 3}
+  m_Name: PuzzleDatabase
+  m_EditorClassIdentifier: 
+  facilityDialogueSets:
+  - facilityType: 2
+    dialogues:
+    - {fileID: 11400000, guid: 6ae873e6fe38fae4286295eb95235356, type: 2}
+  - facilityType: 0
+    dialogues:
+    - {fileID: 11400000, guid: 86297e0e55b731340ac35cb6fcbed221, type: 2}
+  - facilityType: 1
+    dialogues:
+    - {fileID: 11400000, guid: 4da485ead21545a4786e7be6a36b5624, type: 2}
+  - facilityType: 3
+    dialogues:
+    - {fileID: 11400000, guid: 82d24f5bf48c4d048817667b7fffdff0, type: 2}

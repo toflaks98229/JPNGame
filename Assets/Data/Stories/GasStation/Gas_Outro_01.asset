@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d500885a720a165439cbcfcae6eaa042, type: 3}
+  m_Name: Gas_Outro_01
+  m_EditorClassIdentifier: 
+  storyID: Gas_Outro_01
+  facilityType: 2
+  situation: Outro_Normal
+  dialogues:
+  - speakerName: "\uC8FC\uC720\uC18C \uC9C1\uC6D0"
+    sentence: "\uAC00\uB4DD \uCC44\uC6CC\uB4DC\uB838\uC2B5\uB2C8\uB2E4!\n\uC138\uCC28
+      \uCFE0\uD3F0\uB3C4 \uD55C \uC7A5 \uB4DC\uB9B4\uAC8C\uC694."
+    speakerSprite: {fileID: 0}
+  - speakerName: "\uD50C\uB808\uC774\uC5B4"
+    sentence: "\uAC10\uC0AC\uD569\uB2C8\uB2E4. \uC774\uC81C \uB9C8\uC74C \uB193\uACE0
+      \uB2EC\uB9B4 \uC218 \uC788\uACA0\uB124\uC694."
+    speakerSprite: {fileID: 0}

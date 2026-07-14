@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d500885a720a165439cbcfcae6eaa042, type: 3}
+  m_Name: Conv_Event_01
+  m_EditorClassIdentifier: 
+  storyID: Conv_Event_01
+  facilityType: 0
+  dialogues:
+  - speakerName: "\uC54C\uBC14\uC0DD"
+    sentence: "\uC5B4\uC11C\uC624\uC138\uC694~ \uC9C0\uAE08 \uB3C4\uC2DC\uB77D 1+1
+      \uD589\uC0AC \uC911\uC774\uC5D0\uC694."
+    speakerSprite: {fileID: 0}
+  - speakerName: "\uD50C\uB808\uC774\uC5B4"
+    sentence: "\uC624, \uB9C8\uCE68 \uBC30\uAC00 \uACE0\uD320\uB294\uB370 \uC798\uB410\uB124\uC694.\n\uBB3C\uB3C4
+      \uAC19\uC774 \uACC4\uC0B0\uD574\uC8FC\uC138\uC694."
+    speakerSprite: {fileID: 0}
+  - speakerName: "\uC54C\uBC14\uC0DD"
+    sentence: "\uBD09\uD22C \uD544\uC694\uD558\uC2E0\uAC00\uC694? 100\uC6D0 \uCD94\uAC00\uB429\uB2C8\uB2E4."
+    speakerSprite: {fileID: 0}
+  - speakerName: "\uD50C\uB808\uC774\uC5B4"
+    sentence: "\uC544\uB2C8\uC694, \uADF8\uB0E5 \uB4E4\uACE0 \uAC08\uAC8C\uC694."
+    speakerSprite: {fileID: 0}
